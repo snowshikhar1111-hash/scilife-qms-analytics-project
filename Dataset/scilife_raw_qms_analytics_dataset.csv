@@ -1,0 +1,1201 @@
+Record_ID,Module,Department,Status,Priority,Opened_Date,Closed_Date,Owner,Country,Compliance_Score,Days_To_Close
+1,Change Control,IT,Closed,High,2023-05-19,2024-03-09,User_A,Canada,78,73
+2,Training,IT,Closed,High,2024-04-24,2023-05-18,User_C,India,66,74
+3,Audit,IT,On Hold,Critical,2023-01-10,2023-09-05,User_D,Germany,97,35
+4,Training,Operations,In Progress,Critical,2023-08-02,2023-12-31,User_C,UK,67,84
+5,Training,Operations,In Progress,Critical,2023-09-30,2023-05-02,User_A,Germany,72,35
+6,Deviation,Manufacturing,Closed,Low,2023-11-20,2024-03-31,User_A,India,96,93
+7,Audit,Quality,Open,Low,2023-02-17,2023-12-19,User_C,Germany,61,116
+8,Audit,IT,Open,Critical,2024-03-11,2023-06-04,User_B,USA,70,50
+9,Audit,Manufacturing,In Progress,Medium,2023-04-21,2023-03-16,User_D,Germany,83,101
+10,Training,Quality,Open,High,2023-06-02,2023-09-14,User_D,Germany,65,81
+11,Change Control,Regulatory,In Progress,High,2023-05-03,2024-05-14,User_C,UK,85,56
+12,Audit,Operations,Closed,Low,2024-02-09,2024-03-24,User_B,USA,66,14
+13,Document Control,Quality,In Progress,High,2023-12-23,2023-04-26,User_A,USA,98,92
+14,Training,Regulatory,In Progress,Medium,2023-04-12,2023-07-10,User_E,Germany,78,78
+15,Deviation,Quality,Closed,High,2023-08-29,2023-07-13,User_E,UK,65,45
+16,Change Control,Operations,Open,Low,2023-11-17,2023-08-24,User_C,Germany,88,99
+17,Document Control,Operations,In Progress,Low,2023-07-10,2023-04-09,User_B,Germany,98,81
+18,Document Control,Manufacturing,In Progress,Medium,2023-08-05,2024-06-23,User_B,India,61,7
+19,Deviation,IT,Closed,Medium,2023-02-20,2024-01-16,User_D,India,78,63
+20,Change Control,Quality,Open,High,2023-10-19,2024-02-13,User_A,UK,63,118
+21,Training,Quality,In Progress,High,2023-03-22,2023-04-26,User_B,Canada,65,56
+22,CAPA,Regulatory,Closed,Low,2024-05-03,2023-10-08,User_E,India,96,38
+23,Change Control,Operations,In Progress,Medium,2024-01-18,2024-05-27,User_A,Canada,87,53
+24,Deviation,Quality,On Hold,Medium,2023-03-29,2024-06-18,User_A,USA,89,32
+25,Document Control,Operations,Closed,Medium,2023-07-13,2023-02-11,User_C,India,66,87
+26,Training,Quality,Open,High,2023-04-14,2024-02-07,User_B,India,68,91
+27,Change Control,Manufacturing,Open,Medium,2023-09-28,2023-02-19,User_C,UK,84,113
+28,CAPA,IT,Open,Low,2023-04-06,2023-08-16,User_B,Canada,92,100
+29,CAPA,Quality,Open,Low,2024-02-27,2023-04-02,User_D,India,60,17
+30,Audit,Operations,In Progress,High,2024-01-14,2023-07-30,User_C,India,65,101
+31,Audit,Manufacturing,In Progress,Critical,2023-07-17,2024-04-01,User_C,UK,77,102
+32,Deviation,Quality,Open,High,2023-01-01,2024-03-13,User_E,UK,69,101
+33,Change Control,Regulatory,Open,Critical,2024-05-09,2023-02-17,User_C,Canada,87,73
+34,Change Control,IT,Open,Medium,2024-02-11,2023-08-09,User_B,USA,70,71
+35,Document Control,Quality,In Progress,High,2024-01-13,2024-03-29,User_E,USA,92,65
+36,Document Control,Manufacturing,Open,Low,2023-06-16,2023-12-03,User_C,Germany,60,64
+37,Document Control,Regulatory,Open,Medium,2023-05-06,2023-08-25,User_C,India,72,75
+38,Audit,Manufacturing,On Hold,Low,2023-11-09,2023-02-27,User_D,Canada,96,28
+39,Change Control,Manufacturing,On Hold,Medium,2023-03-22,2023-01-28,User_C,India,79,67
+40,Change Control,Regulatory,Open,High,2024-02-22,2024-03-24,User_A,Canada,60,90
+41,CAPA,Manufacturing,Closed,Critical,2023-09-08,2023-07-16,User_E,Canada,62,113
+42,Audit,Regulatory,Open,Medium,2023-06-18,2023-12-21,User_A,Canada,77,65
+43,Training,Quality,On Hold,Critical,2024-04-21,2023-08-22,User_E,India,73,27
+44,Audit,Regulatory,Closed,Medium,2023-03-14,2024-05-12,User_D,UK,90,34
+45,Training,Regulatory,Closed,Low,2023-05-21,2023-08-27,User_C,India,86,64
+46,CAPA,IT,Open,Low,2023-03-11,2024-02-04,User_C,Canada,76,22
+47,Deviation,Regulatory,On Hold,Medium,2023-09-19,2024-08-21,User_C,Germany,88,100
+48,Change Control,Regulatory,On Hold,Critical,2023-12-06,2023-07-17,User_E,USA,95,60
+49,CAPA,Quality,Closed,High,2023-11-04,2023-10-07,User_C,Canada,96,57
+50,Change Control,IT,Open,High,2023-09-02,2023-11-16,User_A,Germany,85,11
+51,Document Control,Operations,In Progress,Low,2023-01-03,2023-05-22,User_C,UK,76,101
+52,Deviation,Quality,In Progress,High,2023-12-03,2024-07-14,User_D,Canada,81,73
+53,Deviation,Quality,On Hold,Low,2023-03-04,2023-03-23,User_A,Germany,84,117
+54,CAPA,Operations,In Progress,High,2023-02-18,2023-07-16,User_C,Canada,61,96
+55,Deviation,Regulatory,On Hold,Medium,2023-03-17,2024-05-10,User_C,India,81,76
+56,Training,Manufacturing,On Hold,Low,2024-01-03,2023-07-20,User_B,Germany,64,83
+57,Deviation,IT,On Hold,Low,2023-06-24,2024-03-07,User_E,India,63,56
+58,Change Control,Manufacturing,In Progress,Medium,2023-04-19,2023-05-10,User_A,India,95,8
+59,Change Control,Operations,On Hold,Low,2023-07-02,2023-08-18,User_B,Germany,65,38
+60,Change Control,Quality,Closed,High,2023-07-11,2023-03-04,User_D,USA,80,73
+61,Change Control,Quality,Open,High,2023-03-06,2024-04-05,User_E,Germany,72,37
+62,Training,IT,Open,Low,2023-12-03,2024-02-26,User_A,USA,96,73
+63,Audit,Quality,On Hold,High,2024-03-26,2023-09-04,User_C,Canada,84,42
+64,Document Control,Quality,Open,Critical,2024-04-18,2024-02-20,User_A,Canada,85,102
+65,CAPA,IT,In Progress,Low,2023-09-28,2024-03-07,User_C,Germany,98,30
+66,Change Control,IT,In Progress,Medium,2023-04-10,2023-09-14,User_E,Canada,79,5
+67,Deviation,Operations,Open,Critical,2023-02-01,2023-03-23,User_C,UK,92,8
+68,Change Control,Quality,In Progress,Low,2023-12-18,2023-07-14,User_D,India,73,43
+69,Deviation,Quality,Open,Medium,2023-05-08,2023-01-16,User_C,India,95,58
+70,Document Control,Operations,Open,High,2024-03-27,2023-08-04,User_D,USA,76,94
+71,Document Control,Regulatory,Open,Medium,2024-02-06,2024-07-07,User_E,Canada,80,37
+72,Document Control,Regulatory,On Hold,Critical,2024-01-04,2024-02-01,User_E,USA,75,37
+73,Deviation,Regulatory,Open,High,2023-12-05,2023-03-27,User_A,India,75,76
+74,Change Control,Operations,On Hold,Low,2023-02-12,2023-07-06,User_D,India,79,24
+75,Document Control,Quality,Open,High,2024-01-07,2023-12-25,User_D,Canada,88,20
+76,Training,Operations,Open,Low,2024-02-23,2023-09-22,User_B,UK,87,25
+77,Deviation,Operations,Open,Low,2024-05-02,2023-11-14,User_B,UK,67,49
+78,Deviation,Regulatory,In Progress,Medium,2023-03-19,2023-12-21,User_B,Canada,83,94
+79,Change Control,Manufacturing,On Hold,Medium,2023-11-10,2023-05-17,User_C,Canada,62,91
+80,Deviation,Quality,On Hold,Medium,2023-10-16,2023-10-24,User_B,USA,84,86
+81,Deviation,Regulatory,Open,Critical,2023-09-27,2024-05-11,User_D,Canada,78,66
+82,Document Control,Manufacturing,Open,Critical,2023-06-11,2024-01-28,User_C,UK,92,35
+83,Change Control,Manufacturing,In Progress,Medium,2023-07-08,2024-02-20,User_E,Canada,61,46
+84,Document Control,IT,In Progress,Critical,2023-09-04,2024-02-02,User_A,USA,74,16
+85,Document Control,Quality,In Progress,High,2024-01-23,2024-06-18,User_B,USA,81,69
+86,Change Control,Manufacturing,On Hold,High,2023-08-04,2024-07-20,User_E,USA,69,110
+87,CAPA,Regulatory,On Hold,Critical,2023-11-11,2023-10-13,User_D,USA,77,77
+88,Document Control,IT,On Hold,Critical,2024-02-17,2024-05-24,User_A,Germany,81,7
+89,Training,Quality,Open,High,2023-12-05,2023-12-13,User_E,Canada,86,119
+90,Training,Operations,On Hold,Low,2024-01-25,2024-05-05,User_A,India,72,94
+91,Deviation,Regulatory,Closed,High,2024-01-12,2023-10-10,User_B,Canada,92,13
+92,Training,Manufacturing,Closed,High,2024-04-25,2023-03-09,User_D,Germany,64,110
+93,Deviation,Manufacturing,In Progress,Critical,2024-03-08,2023-12-04,User_A,USA,85,55
+94,CAPA,Regulatory,On Hold,High,2023-06-17,2023-04-29,User_E,Germany,72,20
+95,Change Control,Manufacturing,Closed,Critical,2023-12-05,2023-10-16,User_B,UK,86,92
+96,Change Control,IT,In Progress,Critical,2023-07-12,2023-12-04,User_B,UK,73,118
+97,Change Control,Quality,On Hold,Medium,2024-03-28,2023-11-21,User_E,Canada,83,82
+98,Training,IT,Open,High,2023-10-10,2024-04-28,User_E,Canada,62,7
+99,CAPA,Manufacturing,Closed,Low,2023-12-02,2023-05-01,User_A,India,89,102
+100,Training,Operations,Open,Medium,2024-01-25,2023-08-27,User_C,India,94,101
+101,Training,Quality,On Hold,Critical,2024-05-02,2024-05-21,User_B,UK,73,118
+102,CAPA,Quality,Closed,Critical,2023-01-13,2023-06-15,User_A,USA,71,28
+103,CAPA,Regulatory,On Hold,Low,2023-08-28,2024-04-27,User_E,Germany,87,77
+104,CAPA,Regulatory,Open,Critical,2023-11-16,2023-10-09,User_A,India,88,17
+105,CAPA,Operations,Closed,High,2024-03-21,2023-01-12,User_E,India,76,6
+106,Change Control,Quality,Open,Medium,2024-04-27,2024-06-04,User_D,USA,99,75
+107,Audit,Operations,On Hold,Critical,2023-05-27,2023-10-23,User_E,USA,80,116
+108,Audit,Regulatory,On Hold,Critical,2023-07-23,2023-01-23,User_E,Canada,82,25
+109,CAPA,Regulatory,Open,Low,2023-03-21,2024-05-22,User_E,Germany,79,23
+110,Audit,Quality,Closed,High,2024-01-14,2023-09-05,User_C,USA,70,93
+111,Audit,IT,Open,Critical,2023-02-12,2023-04-14,User_E,India,93,51
+112,CAPA,Manufacturing,On Hold,Low,2024-04-02,2023-12-14,User_B,India,69,26
+113,Audit,Regulatory,Open,Critical,2023-03-30,2023-06-30,User_B,UK,69,79
+114,Training,Regulatory,On Hold,Low,2023-05-28,2024-07-30,User_A,USA,65,37
+115,Deviation,IT,Open,Low,2023-04-05,2024-04-21,User_C,Canada,95,36
+116,Deviation,IT,Closed,High,2024-03-27,2023-06-02,User_A,Germany,83,68
+117,CAPA,Operations,Closed,Critical,2024-03-03,2023-07-30,User_B,Canada,71,89
+118,Change Control,Operations,Open,High,2023-05-31,2023-07-09,User_B,India,82,43
+119,CAPA,Manufacturing,Open,Low,2023-01-02,2024-01-09,User_D,Canada,86,88
+120,Change Control,Manufacturing,Closed,Medium,2024-01-11,2024-05-03,User_E,India,96,76
+121,Deviation,Quality,On Hold,Critical,2023-01-22,2024-07-28,User_B,India,65,46
+122,CAPA,Operations,Closed,Medium,2024-01-06,2024-04-25,User_A,India,60,105
+123,Document Control,Regulatory,On Hold,Critical,2023-11-09,2024-01-29,User_A,India,65,13
+124,Training,Operations,Open,High,2024-04-29,2024-03-02,User_E,India,81,29
+125,Audit,Regulatory,Open,High,2023-11-24,2023-11-14,User_E,UK,83,93
+126,Change Control,IT,On Hold,High,2023-01-07,2024-01-12,User_D,Canada,84,101
+127,Document Control,Operations,Open,High,2023-07-25,2023-01-11,User_C,UK,74,6
+128,Audit,IT,On Hold,High,2024-03-15,2023-02-23,User_A,UK,85,23
+129,Audit,Manufacturing,In Progress,Medium,2024-01-10,2023-04-18,User_E,USA,67,114
+130,CAPA,Manufacturing,Closed,High,2024-03-26,2023-10-02,User_A,USA,83,24
+131,Audit,Quality,In Progress,Low,2023-04-24,2023-05-30,User_E,USA,97,110
+132,Training,Operations,On Hold,Low,2023-09-29,2024-05-05,User_B,Germany,65,109
+133,Document Control,IT,Closed,Medium,2023-03-24,2023-09-04,User_A,USA,94,110
+134,Audit,Regulatory,On Hold,Critical,2023-06-28,2023-03-23,User_B,Canada,60,97
+135,CAPA,Manufacturing,Closed,Low,2023-07-29,2023-07-19,User_A,UK,95,74
+136,Training,Manufacturing,Closed,Critical,2024-05-14,2023-10-05,User_C,Canada,71,21
+137,Deviation,Regulatory,Closed,Medium,2024-04-08,2023-11-27,User_D,USA,97,93
+138,Document Control,IT,Closed,Critical,2023-11-24,2023-04-27,User_B,Germany,70,106
+139,Audit,IT,On Hold,Critical,2023-05-04,2023-08-30,User_E,Germany,71,72
+140,CAPA,Operations,Closed,Critical,2024-04-25,2023-02-21,User_C,UK,98,98
+141,Deviation,Operations,Closed,Critical,2023-04-23,2023-05-29,User_A,Canada,66,88
+142,Deviation,Quality,In Progress,Medium,2023-01-12,2023-10-10,User_B,India,70,7
+143,Change Control,Manufacturing,Open,Low,2023-05-06,2024-05-05,User_A,Canada,95,91
+144,Training,Operations,Open,High,2023-02-22,2024-03-01,User_A,USA,90,55
+145,Audit,IT,In Progress,Critical,2023-11-27,2024-05-30,User_A,India,92,86
+146,CAPA,Regulatory,In Progress,Low,2024-01-24,2024-03-09,User_D,Germany,72,30
+147,Change Control,IT,On Hold,Low,2023-10-10,2024-02-21,User_D,UK,77,60
+148,Training,Manufacturing,On Hold,Medium,2023-05-20,2024-07-31,User_E,UK,83,104
+149,Change Control,IT,On Hold,Low,2024-02-05,2024-02-04,User_B,Germany,68,68
+150,Document Control,Quality,In Progress,Medium,2024-01-25,2023-12-18,User_C,USA,90,12
+151,Training,Manufacturing,In Progress,Critical,2023-04-07,2024-05-17,User_C,Germany,69,85
+152,Training,Regulatory,Closed,Critical,2023-01-05,2023-07-21,User_C,USA,61,99
+153,Audit,Quality,On Hold,High,2023-02-26,2024-05-23,User_A,India,97,41
+154,Training,Manufacturing,On Hold,High,2024-02-16,2023-08-31,User_D,Germany,74,113
+155,Change Control,Regulatory,On Hold,High,2023-11-30,2023-08-25,User_B,USA,62,101
+156,Training,Quality,Open,Low,2023-03-10,2024-01-16,User_A,India,90,31
+157,Audit,Quality,Closed,Critical,2023-04-28,2023-05-29,User_D,Germany,65,49
+158,Audit,Manufacturing,On Hold,Medium,2024-01-11,2023-06-08,User_D,UK,62,8
+159,Document Control,Operations,On Hold,High,2023-02-28,2023-05-05,User_B,Germany,70,90
+160,Change Control,Quality,On Hold,Medium,2023-02-02,2024-04-04,User_B,Canada,74,94
+161,Deviation,Quality,Open,Medium,2023-11-14,2023-03-14,User_B,Germany,87,100
+162,Deviation,Regulatory,Open,High,2023-02-19,2023-04-24,User_A,Canada,69,92
+163,Training,IT,In Progress,Critical,2024-01-03,2023-10-10,User_E,India,97,114
+164,Document Control,Manufacturing,Closed,High,2024-05-03,2023-01-16,User_B,Germany,66,103
+165,CAPA,Manufacturing,In Progress,Medium,2023-01-19,2023-06-06,User_E,India,74,41
+166,Training,Operations,Closed,High,2023-08-02,2023-07-13,User_A,India,77,100
+167,Document Control,Operations,Open,Medium,2023-07-16,2023-02-07,User_E,USA,77,75
+168,Change Control,Manufacturing,On Hold,Medium,2024-01-14,2024-07-13,User_C,India,83,37
+169,Change Control,Operations,In Progress,High,2024-03-25,2023-05-09,User_E,India,61,35
+170,Change Control,Regulatory,On Hold,Low,2024-04-22,2023-10-30,User_B,Germany,99,59
+171,Change Control,Manufacturing,In Progress,High,2023-02-16,2024-01-16,User_A,Germany,79,16
+172,Change Control,Operations,Open,Low,2023-06-16,2023-09-11,User_B,UK,93,15
+173,Document Control,Manufacturing,Open,Medium,2024-03-27,2024-08-12,User_C,USA,85,92
+174,Document Control,IT,Open,Medium,2023-10-16,2023-08-16,User_B,India,66,76
+175,Audit,Quality,In Progress,Low,2023-05-21,2023-07-06,User_B,USA,97,36
+176,Deviation,Manufacturing,Closed,Medium,2023-03-25,2023-11-05,User_B,Canada,89,61
+177,Change Control,Quality,In Progress,Low,2023-07-01,2023-03-09,User_D,India,64,42
+178,CAPA,Operations,Closed,Low,2024-01-26,2023-10-06,User_C,USA,70,64
+179,Document Control,Quality,In Progress,Medium,2023-03-20,2023-11-14,User_B,UK,60,90
+180,CAPA,Manufacturing,In Progress,Critical,2023-08-03,2024-08-02,User_B,UK,93,102
+181,CAPA,IT,Open,Low,2023-01-14,2023-10-25,User_B,India,60,23
+182,CAPA,Operations,On Hold,High,2023-08-03,2023-04-25,User_A,Canada,78,88
+183,Audit,Manufacturing,On Hold,High,2024-02-07,2023-08-26,User_D,UK,61,60
+184,Document Control,Operations,Closed,Medium,2023-05-08,2023-09-14,User_A,UK,80,18
+185,CAPA,Regulatory,On Hold,Critical,2023-11-06,2024-05-18,User_D,Canada,79,37
+186,Change Control,Quality,In Progress,Medium,2024-04-21,2023-04-03,User_B,USA,82,14
+187,Training,Regulatory,In Progress,Critical,2023-09-05,2023-07-15,User_C,UK,80,84
+188,CAPA,Manufacturing,Open,Low,2024-02-08,2023-09-19,User_E,Germany,83,68
+189,Audit,IT,Open,Low,2023-01-29,2023-12-31,User_E,UK,63,68
+190,Document Control,Operations,On Hold,Low,2023-10-07,2023-08-08,User_B,USA,71,66
+191,Audit,Quality,Closed,Low,2023-12-04,2024-04-01,User_A,USA,81,72
+192,CAPA,Operations,On Hold,High,2023-11-15,2024-04-14,User_C,India,79,95
+193,Document Control,Manufacturing,On Hold,High,2023-07-21,2024-04-26,User_D,Germany,77,96
+194,Training,Operations,On Hold,Medium,2023-12-27,2024-01-15,User_B,USA,60,47
+195,CAPA,Quality,On Hold,Critical,2023-02-26,2024-05-16,User_C,Canada,89,84
+196,Audit,Manufacturing,In Progress,Low,2024-01-27,2023-05-27,User_C,Germany,92,63
+197,Deviation,Operations,Closed,Low,2023-08-06,2024-01-12,User_D,Germany,83,56
+198,Change Control,IT,In Progress,Critical,2023-03-03,2023-07-13,User_C,Canada,73,101
+199,Audit,Manufacturing,Closed,Critical,2023-06-06,2024-08-20,User_A,UK,95,116
+200,Document Control,Manufacturing,Open,Medium,2023-07-21,2023-10-24,User_A,Canada,64,23
+201,CAPA,IT,On Hold,Critical,2023-01-17,2024-04-26,User_A,Canada,70,25
+202,Change Control,Regulatory,In Progress,Low,2023-11-18,2024-01-20,User_C,UK,83,26
+203,CAPA,Quality,Closed,Low,2023-01-06,2024-06-30,User_A,UK,90,13
+204,Document Control,Regulatory,Open,Low,2023-02-27,2024-06-04,User_D,UK,72,13
+205,CAPA,Operations,Open,Low,2023-11-21,2024-08-11,User_C,UK,75,77
+206,Deviation,IT,On Hold,Low,2024-02-16,2023-09-17,User_E,UK,83,31
+207,Change Control,Regulatory,Closed,Medium,2023-11-14,2024-06-03,User_C,Canada,72,21
+208,Change Control,Manufacturing,In Progress,Low,2023-06-18,2023-03-24,User_D,India,83,48
+209,Document Control,Operations,On Hold,Medium,2024-03-28,2023-10-19,User_E,India,85,49
+210,Deviation,Operations,In Progress,Low,2023-03-23,2024-01-05,User_C,USA,61,12
+211,Audit,Regulatory,Open,High,2024-04-18,2023-01-20,User_A,India,75,84
+212,CAPA,Regulatory,In Progress,High,2024-04-12,2023-08-09,User_B,India,97,22
+213,Training,IT,In Progress,High,2024-02-29,2023-06-11,User_B,Canada,60,37
+214,CAPA,Quality,On Hold,High,2024-03-08,2023-01-15,User_A,UK,70,5
+215,CAPA,Regulatory,In Progress,Medium,2023-08-07,2023-07-24,User_B,UK,94,80
+216,Audit,Regulatory,On Hold,Medium,2023-06-26,2023-10-20,User_B,Canada,88,10
+217,CAPA,Manufacturing,Open,Critical,2023-07-23,2024-04-18,User_A,India,96,45
+218,Deviation,Operations,On Hold,Low,2023-03-12,2023-05-03,User_A,Canada,76,59
+219,Deviation,Quality,On Hold,High,2024-01-22,2023-10-08,User_C,USA,98,9
+220,Change Control,Manufacturing,Closed,Medium,2023-09-23,2023-06-22,User_C,UK,87,63
+221,Document Control,IT,In Progress,Low,2023-04-08,2024-04-14,User_A,Germany,88,84
+222,Training,IT,Open,Low,2023-12-11,2023-04-25,User_D,USA,62,22
+223,CAPA,Regulatory,On Hold,Medium,2023-10-18,2024-07-19,User_B,USA,69,53
+224,CAPA,Regulatory,Open,High,2023-07-27,2023-10-19,User_C,Canada,73,86
+225,Audit,IT,Closed,Critical,2023-01-02,2023-06-21,User_B,India,71,69
+226,Document Control,Regulatory,In Progress,Low,2023-05-04,2023-12-27,User_E,UK,89,87
+227,Deviation,Quality,On Hold,Critical,2023-10-07,2024-03-19,User_A,Germany,91,58
+228,Training,Regulatory,In Progress,High,2023-03-15,2023-05-30,User_D,USA,91,65
+229,Change Control,Operations,Closed,High,2023-06-15,2024-04-25,User_E,Germany,91,12
+230,Deviation,Regulatory,Closed,Critical,2023-01-22,2023-05-22,User_E,India,85,7
+231,Document Control,Manufacturing,Open,High,2023-06-03,2023-04-07,User_E,India,60,29
+232,Change Control,Quality,On Hold,Low,2024-03-02,2023-07-12,User_A,Germany,61,73
+233,Audit,Manufacturing,Open,Critical,2024-03-14,2024-01-13,User_C,UK,76,59
+234,Audit,Manufacturing,Closed,High,2023-10-22,2023-05-19,User_A,India,89,44
+235,CAPA,Operations,In Progress,Critical,2023-08-07,2023-09-13,User_C,Germany,98,87
+236,Document Control,Quality,Open,Low,2023-06-06,2024-08-10,User_E,USA,66,86
+237,Training,Quality,Open,High,2024-05-09,2024-01-23,User_E,Germany,86,54
+238,Change Control,Quality,In Progress,Low,2023-08-18,2023-06-08,User_D,Germany,68,99
+239,Deviation,Quality,Open,High,2023-01-20,2024-03-18,User_C,Canada,81,37
+240,Document Control,Quality,In Progress,Medium,2024-04-19,2024-04-23,User_E,India,93,115
+241,Document Control,Operations,On Hold,High,2023-02-10,2024-03-31,User_B,UK,60,22
+242,Audit,Regulatory,In Progress,Critical,2024-03-13,2024-05-05,User_D,UK,68,61
+243,CAPA,Manufacturing,On Hold,High,2023-05-28,2023-10-31,User_A,Canada,79,107
+244,CAPA,Quality,In Progress,Low,2023-04-18,2023-06-02,User_D,UK,78,20
+245,Change Control,Regulatory,Closed,Low,2024-02-07,2023-09-17,User_B,Germany,95,84
+246,Audit,Regulatory,Closed,High,2023-03-25,2023-11-08,User_C,Canada,99,115
+247,Document Control,Manufacturing,On Hold,Critical,2024-04-27,2023-02-04,User_A,USA,63,42
+248,Training,Operations,On Hold,Medium,2024-01-02,2023-03-21,User_A,India,68,45
+249,Audit,IT,Closed,Critical,2023-11-18,2023-05-02,User_C,India,81,11
+250,Change Control,IT,On Hold,Medium,2024-02-18,2024-01-09,User_D,India,77,82
+251,Change Control,Regulatory,In Progress,Low,2023-11-05,2023-11-09,User_E,Germany,71,111
+252,Audit,Manufacturing,In Progress,Critical,2023-10-17,2024-04-25,User_D,USA,98,57
+253,Change Control,IT,Closed,Medium,2024-02-10,2023-04-11,User_B,Canada,68,67
+254,Audit,Regulatory,Open,High,2023-11-19,2024-06-23,User_E,Canada,65,116
+255,Deviation,Operations,In Progress,Low,2023-05-14,2023-07-21,User_D,India,78,93
+256,Audit,IT,On Hold,High,2023-07-26,2024-07-15,User_C,USA,66,36
+257,Audit,Regulatory,Open,Low,2023-10-10,2023-09-09,User_B,USA,75,42
+258,Change Control,Regulatory,Open,Critical,2023-09-23,2023-05-28,User_B,USA,64,26
+259,Change Control,Quality,In Progress,Critical,2023-03-14,2023-12-21,User_B,UK,75,20
+260,CAPA,Operations,In Progress,Low,2024-04-25,2023-07-09,User_E,UK,60,56
+261,CAPA,Quality,Open,Low,2023-12-18,2024-05-27,User_A,India,96,33
+262,Deviation,Manufacturing,Open,Low,2023-02-17,2023-08-01,User_E,USA,98,20
+263,CAPA,Quality,Closed,Critical,2023-11-22,2024-08-05,User_D,USA,78,80
+264,Audit,Quality,On Hold,Medium,2023-08-21,2023-07-21,User_A,Canada,96,21
+265,Change Control,IT,Closed,High,2024-03-18,2023-01-15,User_D,Canada,76,105
+266,CAPA,Regulatory,In Progress,High,2023-04-10,2023-09-04,User_A,India,85,68
+267,CAPA,Operations,Closed,Critical,2023-02-28,2023-11-17,User_E,USA,81,95
+268,Deviation,Quality,Closed,High,2023-09-15,2024-07-12,User_B,India,67,93
+269,Document Control,Operations,Closed,Low,2024-02-17,2023-03-07,User_C,Canada,92,17
+270,Deviation,Quality,Closed,Medium,2024-03-27,2024-03-28,User_B,Canada,61,76
+271,Audit,Manufacturing,On Hold,High,2023-03-06,2023-09-04,User_E,UK,89,60
+272,Change Control,Quality,On Hold,Medium,2023-03-24,2023-07-26,User_A,India,79,9
+273,Deviation,IT,Open,Low,2023-06-03,2024-08-17,User_B,India,77,16
+274,CAPA,Regulatory,In Progress,High,2024-04-17,2024-08-03,User_E,USA,69,45
+275,Change Control,Manufacturing,Closed,Critical,2023-09-23,2024-06-07,User_D,USA,83,7
+276,Change Control,Quality,Open,Medium,2023-11-05,2024-04-03,User_C,UK,63,103
+277,CAPA,Operations,Open,Low,2023-03-20,2024-01-05,User_B,Germany,96,37
+278,Deviation,Manufacturing,Open,Medium,2023-11-11,2023-02-09,User_A,Germany,63,90
+279,CAPA,Manufacturing,On Hold,High,2023-05-30,2023-04-28,User_D,Germany,72,54
+280,Document Control,Quality,Closed,High,2024-03-10,2024-03-30,User_E,India,84,60
+281,Change Control,Manufacturing,Closed,Critical,2023-02-17,2024-03-23,User_C,India,72,112
+282,Training,Operations,In Progress,Low,2024-02-09,2024-04-11,User_A,Canada,77,13
+283,Training,Manufacturing,Closed,Low,2024-01-14,2024-05-19,User_E,India,83,109
+284,Audit,Operations,Closed,Critical,2023-09-05,2023-09-14,User_E,India,61,86
+285,CAPA,Quality,Open,Critical,2023-10-05,2024-07-06,User_B,India,92,54
+286,CAPA,Regulatory,In Progress,Low,2023-12-22,2024-07-27,User_B,UK,78,33
+287,Audit,Manufacturing,Closed,Medium,2023-04-08,2024-08-20,User_A,India,68,43
+288,Audit,Regulatory,On Hold,Medium,2024-02-18,2024-03-24,User_E,USA,87,95
+289,Audit,Operations,Closed,Critical,2023-01-25,2023-10-15,User_B,USA,94,104
+290,Change Control,Manufacturing,Open,Medium,2024-05-07,2024-07-15,User_C,Canada,98,49
+291,Document Control,IT,On Hold,Low,2023-10-11,2023-05-01,User_C,UK,69,21
+292,CAPA,Regulatory,Open,High,2024-03-24,2024-01-30,User_E,USA,60,60
+293,Change Control,Manufacturing,Closed,High,2024-01-04,2023-07-20,User_B,UK,80,102
+294,Audit,Regulatory,On Hold,Medium,2023-10-28,2024-05-14,User_A,UK,68,50
+295,CAPA,Manufacturing,In Progress,Critical,2023-03-09,2024-03-11,User_A,Canada,74,71
+296,Change Control,Quality,In Progress,Critical,2023-01-07,2024-02-19,User_A,UK,94,73
+297,Document Control,Regulatory,On Hold,Critical,2023-11-01,2023-12-11,User_C,India,64,18
+298,Change Control,IT,On Hold,Critical,2023-05-17,2023-08-07,User_B,UK,81,71
+299,Document Control,IT,Open,Critical,2023-06-13,2023-02-01,User_B,Canada,82,27
+300,Audit,Operations,On Hold,Medium,2023-03-24,2023-08-06,User_C,Canada,66,107
+301,Document Control,Manufacturing,Open,High,2024-01-20,2023-01-18,User_A,Canada,82,98
+302,CAPA,Regulatory,Closed,High,2023-05-18,2024-06-22,User_A,USA,84,118
+303,Audit,Operations,Open,Medium,2024-02-24,2023-06-25,User_E,India,86,113
+304,CAPA,Regulatory,On Hold,Critical,2023-03-14,2024-05-20,User_D,USA,65,65
+305,Training,Manufacturing,On Hold,Medium,2023-08-25,2024-08-22,User_B,Germany,93,27
+306,Deviation,IT,Closed,High,2023-02-15,2024-03-14,User_B,India,68,31
+307,Document Control,Quality,On Hold,Low,2023-04-16,2023-06-22,User_B,UK,92,58
+308,Deviation,IT,On Hold,Medium,2024-02-20,2024-01-11,User_D,Canada,65,14
+309,Deviation,Operations,In Progress,Critical,2023-10-15,2024-06-19,User_E,Germany,96,93
+310,Document Control,Quality,In Progress,High,2023-09-19,2023-09-06,User_D,India,90,81
+311,Audit,Operations,Closed,High,2023-06-25,2023-03-23,User_A,USA,93,20
+312,Training,Manufacturing,Open,High,2023-06-15,2024-03-30,User_A,Canada,88,45
+313,CAPA,Quality,In Progress,High,2023-05-25,2024-06-02,User_B,USA,73,102
+314,Change Control,Operations,Open,Critical,2023-11-26,2023-10-06,User_C,India,95,59
+315,CAPA,Manufacturing,On Hold,Low,2024-01-05,2024-02-29,User_B,India,95,105
+316,Change Control,IT,In Progress,High,2023-10-10,2023-09-12,User_C,Germany,74,65
+317,CAPA,Manufacturing,Closed,Medium,2023-02-23,2023-03-11,User_D,UK,67,90
+318,Document Control,Regulatory,Closed,Low,2023-06-27,2023-01-16,User_A,USA,85,85
+319,Training,Manufacturing,Closed,High,2024-02-23,2024-08-02,User_C,Germany,95,91
+320,Change Control,Manufacturing,In Progress,Low,2023-09-01,2024-02-21,User_D,Canada,80,104
+321,Audit,Regulatory,Open,Medium,2023-12-07,2023-08-15,User_A,UK,87,53
+322,CAPA,Operations,On Hold,High,2023-05-07,2023-02-05,User_C,Germany,63,77
+323,CAPA,Operations,Open,Medium,2024-02-13,2023-01-15,User_B,USA,75,56
+324,Change Control,Manufacturing,Open,Critical,2024-02-16,2024-06-25,User_B,India,81,6
+325,Audit,Regulatory,On Hold,High,2024-01-02,2024-02-04,User_B,Canada,71,100
+326,Audit,Regulatory,On Hold,High,2023-09-28,2024-08-03,User_D,USA,75,54
+327,Document Control,IT,In Progress,High,2023-05-12,2024-04-02,User_B,UK,99,90
+328,Document Control,Operations,In Progress,High,2023-04-03,2023-06-05,User_E,UK,97,47
+329,Document Control,Quality,In Progress,Critical,2024-01-14,2024-02-02,User_A,India,96,81
+330,Document Control,Operations,In Progress,High,2023-03-14,2023-09-16,User_D,India,88,12
+331,Document Control,Operations,In Progress,Low,2024-02-15,2024-06-19,User_B,Canada,77,63
+332,Document Control,IT,On Hold,High,2024-02-14,2024-04-16,User_A,Canada,69,69
+333,Training,Quality,Open,Critical,2024-02-07,2023-01-23,User_C,India,98,85
+334,Audit,IT,In Progress,High,2023-09-05,2024-01-29,User_B,India,77,16
+335,Document Control,Quality,In Progress,Low,2023-12-14,2024-07-19,User_A,UK,60,8
+336,Audit,Manufacturing,Open,Critical,2023-09-30,2024-02-13,User_E,India,98,81
+337,Audit,Quality,In Progress,Critical,2023-02-12,2023-01-29,User_C,Germany,80,99
+338,Deviation,IT,Open,Low,2024-01-12,2024-08-07,User_E,USA,60,45
+339,Training,Operations,Open,Low,2023-02-10,2024-05-15,User_A,India,74,11
+340,Document Control,Quality,On Hold,Low,2023-06-19,2024-03-04,User_E,Canada,63,91
+341,CAPA,Quality,Closed,Low,2024-03-09,2023-12-13,User_A,Germany,79,92
+342,Change Control,Regulatory,On Hold,Low,2023-07-31,2024-03-04,User_A,Canada,69,73
+343,CAPA,Operations,Closed,Critical,2024-05-07,2023-05-12,User_E,Germany,82,73
+344,Training,Manufacturing,Closed,Critical,2023-06-17,2024-03-17,User_A,India,93,85
+345,Change Control,IT,Closed,High,2023-02-08,2023-02-23,User_B,USA,92,34
+346,Training,Manufacturing,In Progress,High,2024-01-04,2023-11-23,User_A,Canada,93,77
+347,Audit,Operations,On Hold,Medium,2023-09-02,2024-01-26,User_D,Germany,98,10
+348,Change Control,Quality,Closed,High,2023-05-31,2023-06-04,User_A,UK,69,93
+349,Audit,Quality,Open,High,2023-04-21,2023-12-03,User_D,India,79,23
+350,CAPA,Operations,In Progress,Low,2024-04-24,2024-01-08,User_A,USA,60,84
+351,CAPA,Quality,On Hold,Low,2024-03-11,2023-03-01,User_A,India,72,89
+352,Change Control,Quality,Closed,High,2023-02-16,2023-03-16,User_E,UK,60,70
+353,Change Control,Quality,Open,Medium,2023-03-04,2023-12-31,User_B,USA,64,14
+354,Document Control,IT,On Hold,Low,2023-08-13,2023-06-23,User_B,UK,75,20
+355,Training,IT,On Hold,High,2024-01-01,2023-05-31,User_C,India,74,41
+356,Document Control,Regulatory,In Progress,High,2023-03-10,2023-05-18,User_E,Germany,87,83
+357,Training,Manufacturing,On Hold,Critical,2023-10-26,2024-02-12,User_E,India,90,81
+358,Document Control,Operations,In Progress,Medium,2024-03-07,2024-04-17,User_B,India,82,81
+359,Audit,Operations,Closed,Critical,2023-10-17,2023-07-16,User_E,India,76,36
+360,Change Control,Operations,In Progress,Medium,2023-10-23,2023-07-19,User_B,Canada,93,113
+361,CAPA,Regulatory,Open,Low,2023-07-22,2024-02-02,User_E,UK,72,51
+362,Training,IT,In Progress,Medium,2023-03-02,2024-03-14,User_A,UK,73,114
+363,Training,Regulatory,Open,High,2024-03-09,2023-10-21,User_B,UK,70,76
+364,CAPA,Operations,In Progress,High,2024-03-26,2023-09-04,User_B,Canada,87,47
+365,Document Control,Manufacturing,On Hold,Medium,2023-11-14,2023-07-23,User_D,Germany,91,86
+366,Training,Quality,Closed,Medium,2023-11-10,2023-10-24,User_E,India,94,40
+367,Audit,IT,Open,Medium,2023-06-10,2023-05-26,User_E,Germany,90,30
+368,Change Control,IT,In Progress,Critical,2023-11-27,2023-06-30,User_B,Canada,76,14
+369,CAPA,Regulatory,In Progress,Medium,2023-01-16,2023-06-18,User_A,UK,68,35
+370,Change Control,IT,In Progress,Low,2023-12-04,2023-07-30,User_A,India,69,101
+371,Training,Operations,On Hold,Critical,2023-04-04,2024-05-11,User_A,USA,67,33
+372,Training,Operations,On Hold,Critical,2023-10-31,2024-07-20,User_E,USA,80,9
+373,CAPA,Regulatory,Open,Medium,2023-05-18,2024-08-15,User_D,Germany,72,81
+374,Audit,Operations,Open,Low,2023-12-04,2024-05-28,User_B,UK,64,5
+375,Deviation,Manufacturing,On Hold,Critical,2023-02-07,2024-01-16,User_C,USA,65,91
+376,CAPA,Regulatory,Open,High,2023-05-07,2023-04-23,User_D,Germany,89,108
+377,Deviation,Manufacturing,Closed,Critical,2023-10-02,2023-05-15,User_C,Canada,90,7
+378,Document Control,Quality,Closed,Medium,2023-06-13,2023-11-19,User_D,Germany,76,71
+379,Deviation,Manufacturing,On Hold,Low,2024-03-18,2024-04-12,User_A,Germany,70,75
+380,Audit,Quality,Open,Medium,2023-11-15,2023-08-28,User_E,Germany,79,104
+381,Document Control,Quality,In Progress,High,2023-03-18,2023-07-26,User_C,India,68,39
+382,Deviation,Manufacturing,Closed,High,2023-06-23,2024-03-08,User_D,Germany,61,19
+383,Document Control,Regulatory,On Hold,High,2024-01-22,2024-08-04,User_E,Germany,96,108
+384,Deviation,Operations,Open,Medium,2024-04-02,2023-06-30,User_C,India,60,71
+385,Audit,Operations,On Hold,Critical,2023-12-24,2024-01-27,User_B,India,63,97
+386,Deviation,Quality,In Progress,Medium,2023-11-17,2023-07-02,User_D,Canada,95,34
+387,Deviation,Quality,Closed,Low,2024-01-11,2024-04-07,User_B,UK,84,107
+388,Deviation,Regulatory,On Hold,Critical,2023-04-01,2023-12-26,User_A,USA,62,86
+389,CAPA,IT,On Hold,High,2023-08-26,2024-05-18,User_B,USA,68,79
+390,CAPA,Manufacturing,On Hold,Medium,2023-09-21,2023-01-14,User_B,Germany,81,47
+391,CAPA,Quality,In Progress,High,2023-06-28,2023-04-13,User_D,Canada,82,117
+392,Audit,Operations,On Hold,High,2024-05-08,2023-01-16,User_A,Germany,71,64
+393,Document Control,Regulatory,In Progress,Low,2024-05-04,2023-10-25,User_B,USA,69,106
+394,Training,Manufacturing,In Progress,Critical,2023-07-28,2023-06-05,User_E,India,93,44
+395,Deviation,Regulatory,In Progress,Low,2023-03-14,2024-03-09,User_C,UK,69,69
+396,Deviation,Manufacturing,Closed,Low,2024-01-25,2024-04-11,User_B,Canada,89,33
+397,Audit,Manufacturing,Closed,Low,2023-04-17,2023-07-31,User_A,India,81,78
+398,Deviation,Quality,On Hold,High,2023-12-11,2023-08-10,User_B,UK,65,96
+399,CAPA,Regulatory,On Hold,Low,2023-10-22,2023-01-16,User_C,Canada,61,99
+400,Training,Regulatory,Closed,Low,2024-01-04,2024-01-21,User_A,Canada,89,23
+401,Change Control,Operations,Open,Critical,2024-03-19,2024-04-01,User_D,USA,61,7
+402,Deviation,Operations,Closed,Critical,2023-10-11,2023-04-26,User_A,India,91,40
+403,CAPA,Quality,In Progress,Low,2023-12-19,2024-02-15,User_D,Canada,75,47
+404,Change Control,Quality,Closed,Critical,2023-07-01,2023-04-16,User_A,Canada,71,19
+405,Training,IT,In Progress,Critical,2023-02-06,2024-02-02,User_C,UK,60,101
+406,Change Control,Operations,On Hold,Low,2023-05-17,2024-04-06,User_C,USA,67,45
+407,CAPA,Manufacturing,Open,High,2023-12-04,2024-03-01,User_A,Germany,72,111
+408,Document Control,Regulatory,On Hold,Low,2023-02-25,2024-05-28,User_B,USA,74,119
+409,Document Control,Quality,In Progress,Critical,2023-07-06,2024-04-08,User_C,Germany,67,113
+410,Change Control,Regulatory,In Progress,High,2023-12-07,2023-10-28,User_D,India,69,94
+411,Audit,Regulatory,In Progress,Medium,2023-09-15,2024-06-27,User_D,India,64,84
+412,Change Control,IT,Open,High,2024-03-20,2023-07-22,User_E,Canada,78,40
+413,Deviation,Operations,Closed,Critical,2023-02-27,2023-06-09,User_D,India,97,101
+414,Deviation,Quality,On Hold,High,2023-12-29,2024-06-08,User_E,Canada,70,88
+415,Document Control,Regulatory,On Hold,Low,2023-05-03,2024-02-07,User_A,USA,79,81
+416,Audit,Quality,Closed,Medium,2023-07-07,2023-11-22,User_A,India,79,37
+417,CAPA,Manufacturing,On Hold,Medium,2023-08-18,2023-03-27,User_A,USA,80,9
+418,Deviation,IT,Open,Medium,2023-06-17,2023-10-07,User_B,USA,77,105
+419,Document Control,Manufacturing,On Hold,Critical,2024-02-24,2023-08-23,User_B,India,69,82
+420,Training,Quality,In Progress,Critical,2023-04-24,2024-06-23,User_E,USA,93,95
+421,Document Control,Quality,Closed,Medium,2023-09-09,2023-05-03,User_D,India,85,91
+422,Deviation,Operations,Open,High,2023-04-17,2023-09-18,User_D,India,89,18
+423,Deviation,Regulatory,Closed,Medium,2023-02-06,2023-08-31,User_A,India,68,108
+424,Document Control,Regulatory,Open,High,2023-12-01,2023-04-03,User_C,Germany,90,72
+425,CAPA,Manufacturing,In Progress,High,2023-04-02,2023-05-15,User_B,USA,63,107
+426,Change Control,IT,Closed,Critical,2023-01-18,2023-07-04,User_B,UK,65,87
+427,Deviation,Regulatory,On Hold,High,2023-12-20,2023-03-20,User_A,India,73,51
+428,Document Control,Operations,Open,Medium,2023-03-04,2023-02-26,User_B,USA,63,58
+429,Document Control,Manufacturing,Closed,Critical,2023-05-30,2023-09-23,User_A,Canada,85,8
+430,Audit,Manufacturing,On Hold,Low,2023-05-19,2023-02-09,User_E,India,98,98
+431,Change Control,Operations,Closed,Low,2023-07-05,2023-10-18,User_D,India,76,87
+432,Training,IT,Closed,Critical,2023-07-04,2023-09-04,User_C,UK,78,99
+433,CAPA,Operations,Closed,Medium,2023-07-24,2023-09-15,User_D,Germany,65,99
+434,Training,IT,Open,Low,2023-09-17,2024-01-13,User_D,Germany,88,13
+435,Change Control,Operations,On Hold,Low,2023-08-02,2024-05-19,User_E,India,70,57
+436,Change Control,Operations,In Progress,High,2023-09-13,2023-02-04,User_B,USA,75,81
+437,Change Control,Quality,Open,High,2023-05-15,2024-08-18,User_C,Canada,89,82
+438,Training,Manufacturing,Open,Medium,2023-03-02,2024-05-14,User_B,Canada,84,64
+439,Change Control,Operations,Open,Critical,2023-12-29,2024-05-18,User_D,USA,99,50
+440,Document Control,Operations,In Progress,Medium,2023-11-06,2023-11-20,User_A,India,70,58
+441,Training,Regulatory,On Hold,Critical,2023-03-29,2024-01-20,User_D,Canada,66,78
+442,Change Control,Manufacturing,On Hold,Low,2023-11-20,2023-02-04,User_B,Germany,85,116
+443,Document Control,Regulatory,On Hold,High,2024-04-20,2023-12-10,User_D,USA,81,99
+444,Audit,Manufacturing,Closed,Medium,2023-07-26,2023-12-31,User_A,UK,84,41
+445,Change Control,Regulatory,Closed,Medium,2023-05-09,2023-05-06,User_E,India,78,27
+446,Training,Operations,Closed,Critical,2023-11-07,2023-02-27,User_B,USA,90,31
+447,Deviation,Operations,In Progress,Critical,2023-01-03,2023-04-19,User_D,Canada,85,74
+448,Change Control,Quality,Closed,Medium,2024-04-06,2024-04-13,User_B,India,95,94
+449,Deviation,Regulatory,In Progress,Critical,2024-02-26,2024-06-16,User_E,Germany,82,70
+450,Document Control,IT,On Hold,Medium,2023-08-30,2024-02-19,User_D,India,72,113
+451,Audit,Quality,Closed,Medium,2023-05-01,2023-08-12,User_D,India,84,65
+452,CAPA,Regulatory,Closed,Medium,2024-01-20,2024-05-27,User_B,Germany,61,81
+453,Audit,Regulatory,Open,Low,2023-04-12,2024-04-02,User_B,Germany,61,55
+454,Change Control,Quality,In Progress,Critical,2023-02-07,2024-08-08,User_A,India,75,54
+455,Deviation,Operations,On Hold,High,2023-12-07,2023-09-25,User_E,Germany,68,23
+456,Deviation,Regulatory,Open,High,2024-05-10,2023-05-11,User_A,USA,87,5
+457,Training,Operations,Open,Critical,2024-02-17,2023-03-05,User_D,Germany,72,44
+458,Deviation,Quality,On Hold,Medium,2023-05-13,2023-12-07,User_B,Germany,94,36
+459,Training,Operations,Open,High,2024-05-11,2023-09-08,User_D,India,72,26
+460,Document Control,Manufacturing,In Progress,High,2023-07-21,2024-06-23,User_D,USA,90,116
+461,CAPA,IT,In Progress,Critical,2023-12-14,2024-05-07,User_C,UK,80,97
+462,Change Control,Regulatory,Closed,High,2023-01-21,2023-07-16,User_C,UK,91,70
+463,Training,IT,Open,Medium,2023-08-30,2023-09-29,User_D,Canada,93,44
+464,CAPA,Operations,Closed,Critical,2024-03-30,2024-01-09,User_B,Germany,67,42
+465,Deviation,Regulatory,Open,Medium,2024-03-26,2024-05-15,User_D,Germany,61,52
+466,Deviation,Operations,In Progress,High,2023-04-19,2024-03-16,User_C,USA,97,59
+467,CAPA,Manufacturing,In Progress,High,2023-10-30,2023-09-06,User_B,UK,91,79
+468,Deviation,Quality,In Progress,Medium,2023-03-25,2023-11-10,User_D,Canada,99,85
+469,Document Control,Regulatory,Open,Low,2023-03-24,2023-11-04,User_E,USA,87,59
+470,Document Control,Manufacturing,In Progress,High,2023-10-18,2023-03-27,User_E,Germany,96,55
+471,CAPA,Manufacturing,Open,Low,2024-03-27,2023-12-09,User_D,UK,60,111
+472,Training,Regulatory,Closed,High,2023-03-10,2024-04-28,User_B,Canada,69,64
+473,Training,Operations,Open,Low,2023-05-09,2023-10-20,User_D,India,63,12
+474,CAPA,Manufacturing,Closed,Low,2023-07-15,2023-03-23,User_D,UK,94,90
+475,Training,IT,Open,Low,2023-05-20,2023-09-30,User_C,Canada,69,72
+476,Training,Manufacturing,Closed,Medium,2024-03-19,2024-08-07,User_E,USA,70,79
+477,Document Control,Operations,In Progress,Low,2023-10-10,2023-01-22,User_C,India,73,76
+478,Training,Operations,Closed,Low,2023-11-08,2023-05-31,User_C,Canada,97,13
+479,Audit,IT,In Progress,Low,2023-08-22,2024-07-18,User_D,Canada,71,94
+480,Change Control,Manufacturing,In Progress,High,2023-01-23,2023-01-27,User_C,Germany,76,6
+481,Deviation,Operations,Closed,Low,2023-06-02,2023-03-14,User_E,UK,75,84
+482,Audit,Regulatory,Open,High,2023-10-04,2023-09-20,User_C,Germany,94,99
+483,Training,Quality,Open,Low,2023-03-02,2024-04-19,User_E,India,61,74
+484,Document Control,Quality,On Hold,Low,2023-11-15,2024-01-21,User_C,Canada,70,89
+485,CAPA,Quality,Open,Medium,2024-01-13,2024-06-13,User_E,Germany,62,94
+486,Training,Manufacturing,On Hold,High,2023-02-21,2023-04-10,User_C,UK,88,63
+487,Document Control,IT,Open,Low,2023-12-10,2023-07-04,User_C,India,77,23
+488,Change Control,Operations,Open,High,2023-06-02,2023-03-27,User_B,USA,79,32
+489,Training,Regulatory,In Progress,High,2023-08-25,2024-02-14,User_E,Germany,73,76
+490,CAPA,Regulatory,On Hold,Critical,2023-11-07,2023-03-22,User_E,India,93,18
+491,Document Control,Manufacturing,Open,Medium,2023-10-29,2023-07-09,User_E,USA,90,28
+492,Document Control,Quality,On Hold,Medium,2023-02-01,2023-05-14,User_A,Germany,99,116
+493,Document Control,Manufacturing,In Progress,Medium,2023-02-24,2024-01-26,User_C,India,77,48
+494,Change Control,IT,In Progress,Critical,2023-12-18,2023-10-30,User_E,India,89,105
+495,Training,IT,On Hold,Critical,2024-01-24,2023-07-24,User_A,Germany,84,60
+496,Change Control,Operations,In Progress,Medium,2023-02-05,2023-08-26,User_B,India,78,94
+497,Deviation,Operations,Closed,Critical,2023-04-20,2024-03-16,User_E,Canada,67,99
+498,Deviation,IT,Closed,Critical,2024-05-04,2024-03-21,User_E,Germany,87,55
+499,Training,IT,In Progress,Critical,2023-06-26,2024-04-15,User_A,India,67,36
+500,Change Control,IT,Closed,Medium,2023-12-28,2023-01-31,User_C,USA,90,54
+501,CAPA,Manufacturing,Open,Medium,2023-11-10,2023-03-15,User_B,USA,62,45
+502,Document Control,IT,On Hold,Medium,2023-10-22,2023-06-24,User_E,Canada,62,70
+503,Document Control,Regulatory,Open,Critical,2023-12-02,2023-02-06,User_C,Germany,81,29
+504,Training,Quality,On Hold,Medium,2023-04-07,2023-11-17,User_B,India,76,112
+505,Deviation,IT,In Progress,Critical,2024-01-04,2023-10-22,User_D,India,95,65
+506,Deviation,Quality,Open,Low,2023-08-01,2023-10-18,User_D,USA,76,70
+507,Document Control,Manufacturing,In Progress,Critical,2023-11-13,2023-06-23,User_B,Canada,73,46
+508,Training,Quality,In Progress,High,2023-05-17,2023-08-22,User_A,USA,68,69
+509,Change Control,Manufacturing,On Hold,Medium,2023-01-06,2023-06-05,User_B,USA,89,40
+510,Deviation,Regulatory,On Hold,Medium,2024-05-13,2023-02-09,User_B,Canada,80,80
+511,Change Control,Manufacturing,On Hold,High,2023-04-19,2023-02-24,User_A,Germany,71,13
+512,Deviation,Manufacturing,Open,Critical,2023-02-04,2024-04-25,User_A,India,96,40
+513,Deviation,Operations,Closed,Low,2023-02-08,2023-02-13,User_C,Germany,91,109
+514,Audit,IT,On Hold,High,2023-05-30,2024-03-12,User_C,UK,70,96
+515,Deviation,IT,On Hold,High,2024-02-29,2023-08-19,User_A,UK,79,42
+516,CAPA,Regulatory,Open,Critical,2023-04-28,2024-06-27,User_D,UK,94,37
+517,Training,Regulatory,On Hold,Medium,2023-09-18,2024-01-12,User_D,Canada,70,46
+518,Training,IT,Open,Critical,2024-03-01,2024-07-13,User_B,USA,67,65
+519,Change Control,Operations,In Progress,High,2023-03-28,2024-08-14,User_E,Germany,63,50
+520,Deviation,IT,On Hold,High,2024-04-09,2023-05-06,User_B,India,86,90
+521,CAPA,Operations,On Hold,Medium,2023-03-17,2023-09-06,User_B,UK,99,93
+522,Change Control,Regulatory,In Progress,Medium,2024-04-15,2023-12-11,User_E,Germany,97,65
+523,Audit,Quality,In Progress,Medium,2024-04-08,2024-03-26,User_A,UK,89,22
+524,Change Control,Regulatory,In Progress,Critical,2024-03-26,2023-06-07,User_D,UK,86,74
+525,Change Control,Regulatory,On Hold,Medium,2024-02-18,2023-01-19,User_B,India,80,86
+526,Deviation,Manufacturing,Closed,High,2023-11-09,2023-10-25,User_E,Canada,79,84
+527,Audit,Manufacturing,Closed,High,2024-01-18,2024-02-02,User_C,USA,63,19
+528,Change Control,Manufacturing,Closed,Low,2023-08-02,2023-03-01,User_B,Canada,70,52
+529,CAPA,Manufacturing,On Hold,Critical,2024-04-01,2024-06-10,User_D,Germany,72,76
+530,CAPA,Operations,In Progress,Low,2023-10-12,2024-08-19,User_A,Canada,68,17
+531,Training,IT,On Hold,High,2023-08-27,2023-10-15,User_B,Germany,63,47
+532,Audit,Quality,In Progress,Low,2023-06-14,2023-11-06,User_B,Germany,71,64
+533,Audit,Regulatory,On Hold,High,2023-03-28,2024-08-21,User_E,USA,68,61
+534,Training,Operations,On Hold,Low,2023-05-21,2023-05-25,User_C,India,72,75
+535,Change Control,Quality,In Progress,Medium,2023-06-09,2024-08-12,User_C,USA,85,21
+536,Audit,Operations,Closed,Low,2023-02-15,2023-06-06,User_A,Canada,97,54
+537,CAPA,Operations,In Progress,Medium,2024-01-07,2024-05-14,User_D,Germany,72,36
+538,CAPA,Regulatory,Open,Medium,2024-05-09,2024-05-02,User_A,UK,98,26
+539,Deviation,IT,Open,Critical,2023-04-22,2023-06-18,User_B,UK,87,59
+540,Audit,Manufacturing,In Progress,Medium,2024-02-11,2024-01-29,User_B,Germany,78,119
+541,Change Control,IT,On Hold,Medium,2023-02-14,2023-06-22,User_C,USA,83,61
+542,Training,Regulatory,Open,Low,2024-02-05,2024-03-26,User_D,India,78,17
+543,Training,Regulatory,Open,High,2023-09-04,2023-07-18,User_E,USA,72,51
+544,Change Control,Regulatory,On Hold,Critical,2023-04-14,2024-02-29,User_D,Germany,72,91
+545,Document Control,Quality,On Hold,Medium,2023-03-26,2023-12-15,User_B,Germany,87,66
+546,Deviation,IT,Closed,Critical,2024-03-25,2023-07-10,User_E,India,61,58
+547,Training,IT,On Hold,Low,2024-04-29,2023-10-25,User_D,Canada,69,33
+548,Audit,Operations,In Progress,Medium,2023-05-14,2023-07-16,User_D,Canada,81,26
+549,Deviation,Operations,In Progress,Low,2023-04-18,2023-05-28,User_E,India,72,69
+550,Audit,Operations,Closed,Critical,2023-01-18,2023-05-20,User_B,Canada,68,33
+551,CAPA,Regulatory,Open,Low,2023-04-04,2023-07-23,User_D,UK,92,52
+552,Deviation,IT,Open,Critical,2023-05-30,2023-11-22,User_E,Canada,73,9
+553,Training,Regulatory,On Hold,Low,2023-09-03,2023-06-03,User_B,Canada,79,39
+554,Deviation,Quality,In Progress,Critical,2023-10-16,2023-01-26,User_E,Canada,74,78
+555,Deviation,Operations,Open,High,2024-02-18,2023-11-08,User_E,UK,91,87
+556,Deviation,Regulatory,Closed,Low,2023-07-28,2024-03-08,User_D,Canada,92,105
+557,Document Control,Regulatory,Closed,Low,2023-05-06,2023-09-12,User_B,UK,76,75
+558,Deviation,Quality,In Progress,High,2023-08-23,2023-04-27,User_D,India,83,50
+559,Audit,Manufacturing,Closed,High,2024-02-20,2023-04-08,User_A,USA,89,39
+560,CAPA,IT,Closed,Low,2024-03-01,2023-05-19,User_A,India,72,49
+561,Change Control,Manufacturing,In Progress,High,2024-05-13,2023-12-17,User_B,USA,75,17
+562,Deviation,Operations,On Hold,Medium,2024-04-06,2023-01-14,User_E,India,61,14
+563,Training,Regulatory,On Hold,Critical,2023-05-02,2023-12-03,User_D,USA,76,70
+564,Deviation,Quality,Closed,Critical,2023-05-18,2024-02-24,User_D,USA,91,74
+565,Training,Quality,On Hold,Critical,2024-05-09,2023-11-12,User_B,Germany,67,76
+566,Audit,IT,On Hold,Medium,2023-04-25,2023-08-23,User_B,USA,62,104
+567,Training,Manufacturing,Closed,High,2024-02-24,2023-12-24,User_A,USA,71,29
+568,Change Control,IT,On Hold,High,2023-06-11,2023-11-27,User_C,Germany,79,48
+569,CAPA,Regulatory,Closed,Low,2023-07-20,2024-07-22,User_B,Canada,75,64
+570,Training,IT,Open,High,2023-08-22,2023-07-10,User_C,Canada,73,51
+571,Training,Quality,In Progress,Low,2023-01-28,2024-01-31,User_B,Germany,75,44
+572,CAPA,Quality,In Progress,Medium,2023-01-11,2023-04-28,User_E,UK,92,11
+573,Change Control,Operations,On Hold,Critical,2023-07-25,2024-06-24,User_E,USA,89,50
+574,Deviation,Operations,On Hold,Critical,2023-06-16,2024-02-24,User_A,USA,71,27
+575,Training,Regulatory,On Hold,Critical,2023-09-04,2023-11-02,User_A,Germany,74,87
+576,CAPA,Manufacturing,In Progress,High,2023-02-16,2023-06-30,User_C,Germany,77,50
+577,Audit,IT,Open,Low,2023-09-03,2023-12-07,User_B,UK,87,90
+578,CAPA,Regulatory,Open,Low,2023-05-07,2024-05-17,User_D,Canada,82,17
+579,Audit,Operations,In Progress,Medium,2023-05-27,2023-07-24,User_A,India,73,25
+580,Change Control,IT,Open,High,2023-04-28,2023-01-22,User_D,Canada,89,5
+581,Deviation,Operations,In Progress,Medium,2024-02-03,2023-07-24,User_D,USA,92,23
+582,CAPA,IT,Open,Low,2024-01-17,2024-05-14,User_B,Germany,74,64
+583,Document Control,Manufacturing,Closed,Low,2024-02-16,2023-07-11,User_C,UK,66,37
+584,Training,Regulatory,Closed,Critical,2023-06-01,2023-11-22,User_B,Canada,74,8
+585,Change Control,IT,In Progress,High,2023-03-13,2023-02-09,User_A,UK,97,110
+586,CAPA,Quality,Open,Low,2023-12-29,2023-04-16,User_D,Canada,70,7
+587,Training,Quality,On Hold,Critical,2023-05-17,2024-01-26,User_B,USA,88,95
+588,CAPA,IT,Open,High,2023-06-24,2024-03-29,User_B,India,90,56
+589,Audit,IT,Closed,Medium,2023-10-16,2023-11-04,User_B,UK,84,109
+590,CAPA,IT,Closed,High,2024-03-21,2024-01-06,User_A,UK,83,103
+591,Document Control,Quality,Open,High,2024-04-25,2024-01-19,User_C,India,78,32
+592,CAPA,Quality,Open,Low,2023-01-19,2024-07-17,User_B,UK,61,74
+593,CAPA,IT,On Hold,Low,2023-07-14,2023-11-09,User_A,UK,81,74
+594,Document Control,Operations,On Hold,High,2023-11-26,2024-03-06,User_D,Canada,79,59
+595,Change Control,Operations,Open,Low,2024-02-28,2023-09-13,User_E,Canada,92,61
+596,CAPA,Manufacturing,Open,Low,2023-06-24,2023-09-04,User_A,India,67,112
+597,Document Control,Regulatory,Open,Low,2024-05-04,2024-06-27,User_E,USA,84,91
+598,Training,Operations,Open,Critical,2024-03-24,2023-07-14,User_B,UK,68,101
+599,Audit,Quality,In Progress,Critical,2024-02-17,2024-04-22,User_B,USA,93,20
+600,Audit,Operations,Open,High,2024-03-09,2024-01-08,User_A,India,82,28
+601,CAPA,Manufacturing,On Hold,Low,2023-12-20,2023-10-20,User_E,India,64,73
+602,Change Control,Manufacturing,Closed,Critical,2024-05-13,2024-07-16,User_B,Canada,84,45
+603,Change Control,Regulatory,In Progress,High,2023-05-21,2023-12-12,User_D,UK,67,110
+604,Training,Operations,Open,Low,2023-09-03,2023-06-21,User_C,Germany,75,81
+605,CAPA,Quality,Closed,Medium,2024-01-20,2023-06-19,User_C,India,74,51
+606,Audit,Quality,In Progress,Low,2024-02-22,2024-04-28,User_B,UK,60,80
+607,Change Control,IT,Closed,Low,2023-04-03,2023-11-28,User_E,USA,81,73
+608,CAPA,Quality,Open,Critical,2024-03-07,2023-01-22,User_B,Canada,62,105
+609,Change Control,Regulatory,Open,High,2023-08-27,2024-03-09,User_E,USA,97,35
+610,Document Control,Regulatory,On Hold,High,2023-07-24,2023-03-24,User_D,India,73,96
+611,Change Control,Quality,Open,Critical,2023-02-17,2024-08-20,User_E,India,95,96
+612,Audit,Quality,Open,Low,2024-03-08,2023-07-30,User_B,USA,77,34
+613,Deviation,IT,In Progress,Medium,2023-09-02,2024-06-15,User_D,India,77,22
+614,Training,Quality,On Hold,Low,2023-11-16,2024-05-29,User_A,UK,62,48
+615,Training,IT,In Progress,Low,2023-11-13,2023-02-18,User_C,India,69,31
+616,Audit,IT,Closed,Medium,2024-02-17,2023-03-11,User_B,Canada,98,103
+617,Change Control,Quality,Open,Critical,2023-10-22,2024-08-10,User_B,UK,60,30
+618,CAPA,Manufacturing,Closed,High,2023-05-08,2023-11-27,User_B,Germany,86,107
+619,Change Control,Manufacturing,In Progress,Critical,2023-12-10,2024-03-20,User_D,India,86,117
+620,Audit,IT,Open,Critical,2023-10-09,2024-02-22,User_A,India,70,119
+621,Training,Quality,Open,Low,2023-01-17,2024-01-31,User_E,Canada,64,64
+622,Change Control,Manufacturing,In Progress,High,2023-03-12,2024-08-01,User_A,Canada,66,22
+623,Training,Quality,In Progress,High,2023-09-26,2023-03-29,User_D,USA,78,101
+624,CAPA,Quality,In Progress,Critical,2023-11-21,2023-07-23,User_B,USA,88,93
+625,Training,Quality,In Progress,Medium,2023-10-09,2023-10-22,User_C,USA,74,60
+626,Training,Operations,In Progress,Critical,2023-11-01,2024-06-20,User_B,Canada,94,35
+627,Deviation,Quality,Open,Medium,2024-03-26,2024-06-17,User_E,USA,96,105
+628,Deviation,Operations,In Progress,High,2023-01-07,2023-06-15,User_C,USA,71,63
+629,Document Control,IT,Open,Critical,2023-11-10,2023-12-16,User_B,Germany,89,6
+630,Deviation,Manufacturing,Open,Low,2023-11-01,2023-05-15,User_C,USA,79,101
+631,Training,Manufacturing,In Progress,Critical,2023-04-13,2023-10-17,User_A,India,96,43
+632,Audit,Manufacturing,In Progress,High,2023-11-05,2023-05-18,User_D,Canada,62,65
+633,Training,Manufacturing,On Hold,Low,2023-07-12,2023-11-20,User_B,UK,68,111
+634,Audit,Manufacturing,Open,Low,2023-08-29,2023-12-08,User_E,Germany,98,111
+635,Audit,Manufacturing,In Progress,Medium,2023-03-03,2023-06-09,User_A,Canada,85,67
+636,Deviation,Manufacturing,In Progress,Low,2023-01-17,2024-04-08,User_B,Canada,61,100
+637,Change Control,IT,In Progress,Low,2023-06-20,2023-02-15,User_A,India,82,22
+638,CAPA,Quality,On Hold,Critical,2023-01-25,2024-03-05,User_E,USA,82,21
+639,Deviation,Regulatory,On Hold,High,2023-09-08,2023-02-01,User_B,India,80,102
+640,Deviation,Operations,Closed,Medium,2023-09-10,2023-08-04,User_E,USA,75,43
+641,Change Control,Regulatory,Open,Critical,2024-01-22,2024-01-01,User_C,USA,68,75
+642,CAPA,Regulatory,Closed,Low,2023-07-26,2024-03-25,User_E,Canada,72,110
+643,Training,Quality,In Progress,Low,2023-01-29,2023-04-16,User_C,USA,87,58
+644,Document Control,Quality,On Hold,Medium,2023-04-27,2023-06-23,User_B,Germany,86,103
+645,Document Control,Quality,On Hold,High,2024-05-05,2023-06-07,User_C,Germany,76,98
+646,Training,Manufacturing,Closed,Medium,2024-02-20,2024-06-23,User_B,Germany,97,80
+647,Deviation,IT,On Hold,Critical,2023-10-09,2023-10-31,User_B,Canada,95,39
+648,CAPA,Manufacturing,In Progress,Medium,2024-01-15,2023-07-24,User_D,India,60,15
+649,Deviation,IT,On Hold,Low,2023-05-24,2024-05-04,User_B,UK,77,65
+650,Audit,IT,Closed,Critical,2023-01-25,2023-05-13,User_C,USA,68,48
+651,Deviation,Regulatory,In Progress,Low,2023-11-06,2024-02-14,User_D,UK,72,72
+652,Deviation,Regulatory,Closed,High,2023-06-05,2024-04-06,User_D,India,99,29
+653,Training,IT,On Hold,Low,2023-03-14,2023-04-24,User_B,India,74,52
+654,Training,IT,Closed,Low,2023-04-30,2024-04-16,User_E,Canada,63,36
+655,Training,Manufacturing,Closed,Medium,2023-11-08,2024-02-10,User_E,Germany,92,88
+656,Document Control,Manufacturing,Open,Low,2023-11-17,2023-12-13,User_D,Germany,83,118
+657,Audit,Regulatory,On Hold,Critical,2023-04-03,2023-06-01,User_B,India,95,99
+658,Training,Quality,On Hold,Critical,2023-03-27,2023-11-23,User_E,Canada,69,8
+659,CAPA,IT,Closed,High,2023-12-02,2024-07-21,User_B,Canada,95,42
+660,Document Control,Manufacturing,Open,Critical,2024-02-29,2024-06-20,User_B,USA,79,67
+661,Change Control,Regulatory,On Hold,Medium,2024-05-13,2024-07-19,User_D,Germany,70,51
+662,CAPA,Manufacturing,In Progress,High,2023-12-30,2024-02-15,User_D,India,71,5
+663,CAPA,IT,Closed,Critical,2024-03-10,2023-11-16,User_A,UK,77,7
+664,Training,IT,On Hold,Medium,2023-04-28,2024-05-19,User_E,Germany,89,105
+665,Change Control,Operations,In Progress,Critical,2023-08-21,2024-07-19,User_E,USA,96,90
+666,Change Control,Quality,On Hold,Critical,2023-07-18,2023-04-29,User_E,Canada,79,66
+667,Document Control,Operations,In Progress,Low,2023-07-25,2024-01-17,User_C,India,84,68
+668,Change Control,Regulatory,Closed,Critical,2024-02-17,2023-08-04,User_B,Germany,71,21
+669,Audit,Manufacturing,On Hold,Critical,2023-12-05,2023-02-22,User_D,UK,80,82
+670,Training,Regulatory,On Hold,Medium,2023-05-27,2023-09-12,User_E,USA,84,109
+671,Change Control,IT,Open,Medium,2024-03-25,2023-10-24,User_A,USA,70,66
+672,Document Control,Operations,Closed,Low,2024-02-29,2023-12-31,User_E,Germany,68,39
+673,Audit,Operations,In Progress,Critical,2024-03-04,2024-04-30,User_B,UK,84,17
+674,Deviation,Operations,On Hold,Low,2023-09-28,2023-04-03,User_B,USA,94,39
+675,Deviation,Regulatory,On Hold,Critical,2024-01-22,2023-04-30,User_D,India,91,47
+676,Audit,IT,In Progress,High,2023-05-19,2023-07-19,User_C,USA,73,6
+677,Document Control,Manufacturing,Closed,High,2023-06-30,2023-09-18,User_D,UK,60,60
+678,Audit,Manufacturing,Open,Low,2024-03-05,2023-10-28,User_E,Canada,76,115
+679,Training,Regulatory,Open,Low,2023-01-30,2023-07-30,User_A,Canada,84,81
+680,Training,Operations,On Hold,Low,2023-02-26,2023-12-02,User_D,Germany,67,55
+681,Deviation,Quality,In Progress,Medium,2023-08-20,2024-06-04,User_C,UK,64,58
+682,Change Control,Regulatory,On Hold,Medium,2023-05-26,2024-02-23,User_D,USA,64,20
+683,Document Control,Regulatory,In Progress,Medium,2024-03-10,2024-06-01,User_B,USA,94,22
+684,Deviation,IT,Open,Low,2024-01-19,2023-03-23,User_E,Canada,78,11
+685,Change Control,Manufacturing,Closed,Critical,2023-02-17,2023-09-14,User_E,Canada,82,49
+686,Change Control,Regulatory,In Progress,High,2023-07-13,2024-08-19,User_E,India,68,40
+687,Training,Regulatory,Open,Low,2023-08-12,2024-07-29,User_E,Canada,89,45
+688,CAPA,Operations,On Hold,Medium,2023-05-16,2023-12-20,User_E,India,75,98
+689,CAPA,Operations,In Progress,Medium,2023-01-22,2023-03-05,User_E,USA,92,46
+690,Audit,Quality,Closed,Low,2023-01-06,2024-06-21,User_A,India,61,109
+691,Training,IT,On Hold,Low,2023-07-23,2024-06-25,User_C,India,73,11
+692,Change Control,Quality,On Hold,Medium,2023-08-27,2024-07-21,User_E,Germany,60,19
+693,Document Control,Operations,Open,Critical,2023-07-04,2023-07-22,User_C,Canada,85,64
+694,CAPA,Manufacturing,In Progress,Medium,2023-12-26,2023-03-09,User_E,India,84,44
+695,Change Control,Operations,On Hold,Medium,2023-10-19,2024-03-22,User_D,USA,75,87
+696,CAPA,IT,Closed,Low,2023-12-01,2023-05-01,User_E,UK,74,111
+697,CAPA,Operations,In Progress,Critical,2023-08-08,2023-05-19,User_B,India,85,41
+698,CAPA,IT,Closed,Medium,2023-04-26,2023-12-02,User_A,Canada,75,70
+699,Document Control,IT,On Hold,Medium,2023-11-09,2023-01-18,User_D,Germany,73,110
+700,Training,IT,Closed,High,2023-02-18,2023-02-08,User_D,USA,88,116
+701,Document Control,IT,Open,Low,2023-06-22,2023-05-02,User_B,Germany,83,59
+702,Deviation,IT,Closed,High,2023-03-23,2023-05-21,User_E,UK,74,81
+703,Change Control,Manufacturing,In Progress,High,2023-11-18,2023-07-17,User_A,India,78,108
+704,Training,Quality,Closed,Medium,2023-11-29,2024-04-29,User_D,India,67,109
+705,Training,Regulatory,Closed,Low,2023-02-14,2024-01-09,User_A,Canada,93,111
+706,Training,Quality,Open,Critical,2023-12-01,2023-08-02,User_D,India,61,111
+707,Training,IT,Closed,Medium,2023-01-20,2023-08-10,User_E,USA,86,99
+708,Document Control,Manufacturing,Closed,Critical,2024-03-23,2023-10-13,User_D,UK,69,84
+709,Training,Operations,On Hold,Critical,2023-08-09,2023-03-24,User_D,Germany,94,110
+710,Audit,Manufacturing,On Hold,Low,2023-05-03,2023-09-10,User_C,UK,82,60
+711,Change Control,IT,In Progress,High,2023-08-22,2023-04-22,User_E,India,67,48
+712,Training,Manufacturing,On Hold,Low,2023-08-09,2023-06-30,User_B,Germany,87,61
+713,Change Control,Manufacturing,On Hold,Critical,2023-11-19,2023-07-17,User_B,Canada,82,10
+714,Audit,IT,On Hold,Medium,2023-12-05,2024-03-26,User_E,UK,63,96
+715,Audit,Manufacturing,On Hold,Critical,2023-01-03,2023-04-06,User_B,Germany,73,36
+716,Change Control,Regulatory,Open,Medium,2023-07-01,2024-04-30,User_E,Germany,88,112
+717,CAPA,Regulatory,On Hold,Medium,2023-07-25,2023-03-03,User_B,Germany,60,78
+718,Deviation,Manufacturing,Open,Low,2023-11-16,2023-05-01,User_C,USA,63,118
+719,CAPA,Operations,Open,Critical,2023-02-09,2023-02-22,User_B,UK,91,22
+720,CAPA,IT,On Hold,High,2023-02-28,2023-08-09,User_D,Germany,92,72
+721,Document Control,Regulatory,Closed,Critical,2024-03-14,2023-07-29,User_E,UK,85,77
+722,CAPA,Operations,Open,Critical,2023-03-03,2023-02-05,User_A,Germany,76,11
+723,Training,Manufacturing,Closed,High,2023-05-12,2023-11-05,User_A,Canada,98,118
+724,Document Control,Operations,Closed,Low,2023-03-01,2023-03-28,User_E,Canada,82,12
+725,Document Control,Quality,On Hold,Critical,2024-01-07,2023-05-27,User_C,Canada,91,68
+726,Audit,Regulatory,In Progress,Critical,2023-11-27,2023-01-30,User_B,India,74,111
+727,CAPA,Manufacturing,On Hold,Medium,2023-05-02,2024-03-25,User_C,Germany,72,11
+728,Audit,IT,In Progress,Critical,2024-04-23,2023-08-09,User_A,India,61,45
+729,Change Control,Manufacturing,In Progress,High,2023-04-17,2024-07-14,User_E,UK,78,44
+730,Deviation,IT,On Hold,Medium,2023-04-06,2024-03-20,User_E,India,83,7
+731,Document Control,Manufacturing,On Hold,Low,2023-12-13,2023-08-05,User_C,UK,83,21
+732,Change Control,Operations,In Progress,Medium,2024-02-18,2024-03-24,User_C,UK,70,70
+733,Change Control,Operations,On Hold,High,2023-08-23,2023-02-21,User_B,UK,81,83
+734,Training,Operations,In Progress,High,2024-01-21,2024-02-25,User_D,India,74,114
+735,Deviation,Quality,Closed,Medium,2023-03-03,2024-06-16,User_D,Germany,69,97
+736,Change Control,IT,On Hold,Low,2023-09-13,2024-03-12,User_B,India,86,118
+737,Change Control,Operations,Closed,Medium,2023-02-18,2023-10-12,User_D,Germany,68,116
+738,Deviation,Quality,Open,Low,2024-01-28,2024-04-02,User_A,Germany,87,56
+739,Deviation,IT,Closed,Medium,2023-12-14,2024-01-14,User_D,UK,60,26
+740,Change Control,Manufacturing,Closed,High,2023-06-08,2023-08-18,User_B,India,76,8
+741,Deviation,Quality,In Progress,Critical,2023-05-04,2024-08-09,User_D,Germany,90,10
+742,Change Control,Regulatory,Closed,Critical,2024-04-26,2023-08-30,User_E,Canada,69,42
+743,Change Control,Quality,On Hold,Low,2023-11-13,2023-12-04,User_C,Germany,96,30
+744,Training,Quality,In Progress,Low,2023-07-26,2024-03-28,User_A,Canada,88,15
+745,CAPA,IT,Open,Low,2023-02-17,2023-03-03,User_E,India,77,94
+746,Change Control,Manufacturing,On Hold,High,2024-02-13,2024-01-21,User_E,India,97,21
+747,Audit,Regulatory,Open,Medium,2024-02-24,2023-09-30,User_B,India,98,92
+748,Document Control,Operations,Closed,High,2023-05-16,2023-10-04,User_C,Germany,65,96
+749,CAPA,Operations,On Hold,Critical,2023-07-20,2024-01-04,User_C,USA,99,103
+750,CAPA,Quality,On Hold,Low,2023-09-07,2023-11-23,User_A,Germany,71,35
+751,CAPA,IT,Open,Medium,2023-11-10,2023-11-30,User_B,Germany,73,81
+752,Training,IT,On Hold,Critical,2023-12-23,2024-07-26,User_A,UK,69,39
+753,Change Control,Operations,On Hold,Critical,2024-01-03,2024-03-06,User_D,UK,79,20
+754,Training,Regulatory,On Hold,Critical,2024-03-04,2023-02-25,User_E,Germany,74,83
+755,Change Control,Manufacturing,Closed,High,2023-11-14,2023-10-06,User_A,Canada,90,111
+756,Training,Regulatory,Open,Low,2023-10-22,2024-01-26,User_E,UK,66,22
+757,Training,Manufacturing,On Hold,Critical,2024-04-24,2023-05-08,User_B,Germany,69,115
+758,Document Control,Operations,In Progress,Low,2023-11-10,2024-07-29,User_D,USA,69,105
+759,Audit,Manufacturing,In Progress,High,2024-05-14,2023-05-06,User_B,Canada,98,116
+760,Training,IT,In Progress,Critical,2023-07-28,2023-09-27,User_D,India,87,66
+761,Document Control,Quality,In Progress,High,2023-12-21,2023-03-26,User_D,Germany,89,116
+762,Deviation,Quality,Closed,High,2024-04-29,2024-05-04,User_E,Germany,96,117
+763,Audit,Operations,On Hold,Low,2023-07-30,2023-11-11,User_B,Canada,62,109
+764,Training,IT,Open,Critical,2023-07-11,2023-01-17,User_B,UK,74,31
+765,CAPA,Regulatory,On Hold,High,2023-02-13,2024-01-11,User_A,UK,80,39
+766,Deviation,IT,Closed,Critical,2023-01-29,2024-06-16,User_B,UK,96,49
+767,Deviation,Quality,In Progress,Low,2023-02-28,2023-12-24,User_A,India,71,39
+768,Document Control,Quality,Closed,High,2023-03-12,2024-03-23,User_C,Canada,63,32
+769,Deviation,IT,On Hold,Low,2023-04-02,2023-08-13,User_C,Canada,68,107
+770,Audit,IT,Open,Critical,2023-09-22,2024-03-14,User_C,UK,98,106
+771,Training,Quality,Closed,Critical,2024-01-18,2024-05-22,User_B,UK,87,13
+772,Training,Regulatory,Open,Low,2023-08-08,2024-07-03,User_B,USA,82,80
+773,CAPA,Operations,Closed,Medium,2024-01-25,2024-01-12,User_A,USA,99,19
+774,Document Control,Operations,Open,High,2024-02-17,2023-11-19,User_D,Germany,81,25
+775,CAPA,IT,Open,Critical,2024-03-17,2024-07-01,User_A,Germany,83,56
+776,Deviation,Operations,In Progress,Critical,2024-02-05,2023-03-05,User_C,Canada,85,39
+777,CAPA,Quality,Open,High,2024-02-04,2024-07-04,User_A,Canada,89,110
+778,Audit,Quality,In Progress,Low,2023-08-03,2024-04-21,User_D,India,92,101
+779,Training,IT,On Hold,Low,2024-04-23,2023-06-23,User_B,India,75,55
+780,Deviation,IT,On Hold,Low,2024-01-22,2023-12-10,User_A,USA,81,87
+781,CAPA,IT,In Progress,Medium,2023-10-04,2024-07-10,User_C,Germany,77,59
+782,Document Control,Regulatory,In Progress,Medium,2023-03-05,2023-12-24,User_C,USA,66,91
+783,Audit,Operations,Closed,Critical,2023-12-12,2023-10-10,User_B,USA,85,81
+784,Audit,IT,Closed,Low,2023-10-19,2024-02-28,User_A,Germany,67,48
+785,CAPA,Manufacturing,Closed,High,2024-05-04,2024-05-24,User_D,India,65,69
+786,Training,Manufacturing,On Hold,Critical,2024-04-29,2023-04-13,User_B,Germany,89,119
+787,CAPA,Quality,Closed,High,2023-09-02,2023-03-30,User_A,UK,98,97
+788,Deviation,Operations,Open,Critical,2024-04-14,2023-08-15,User_E,UK,82,92
+789,CAPA,IT,Open,Medium,2023-03-03,2024-01-03,User_C,UK,91,84
+790,Audit,Manufacturing,Closed,Critical,2024-03-01,2024-05-31,User_D,Canada,81,29
+791,CAPA,Operations,Open,Medium,2023-11-28,2024-07-22,User_D,India,68,91
+792,Training,Quality,On Hold,Critical,2023-06-19,2023-07-10,User_D,India,90,96
+793,Document Control,Regulatory,Open,Low,2024-03-20,2024-08-08,User_C,Canada,66,51
+794,Change Control,Operations,On Hold,High,2023-09-26,2023-09-13,User_A,USA,68,84
+795,CAPA,Operations,In Progress,Low,2023-09-24,2023-09-11,User_B,UK,72,111
+796,Training,Regulatory,In Progress,Critical,2023-02-23,2024-05-30,User_A,UK,62,60
+797,Training,Operations,In Progress,Critical,2023-01-16,2024-03-07,User_B,USA,94,42
+798,Document Control,Quality,In Progress,Critical,2023-01-08,2023-11-26,User_D,Germany,92,15
+799,Audit,Quality,Open,Medium,2023-04-14,2023-04-07,User_A,Germany,80,71
+800,Training,Regulatory,Closed,High,2023-02-28,2023-08-15,User_D,India,90,19
+801,Training,IT,Open,High,2023-11-09,2024-05-14,User_E,Canada,93,5
+802,Training,Manufacturing,On Hold,Critical,2023-02-09,2024-06-12,User_D,India,91,11
+803,Training,IT,Open,Critical,2023-08-25,2023-10-15,User_D,Germany,94,5
+804,Deviation,Operations,Open,Medium,2024-03-18,2023-06-28,User_B,USA,74,53
+805,Deviation,Manufacturing,On Hold,Low,2024-01-21,2023-12-06,User_E,India,91,100
+806,Audit,Regulatory,In Progress,Low,2023-04-04,2024-03-26,User_D,UK,65,77
+807,CAPA,Regulatory,In Progress,High,2023-08-10,2024-02-05,User_D,UK,80,33
+808,Training,Manufacturing,In Progress,Medium,2023-07-23,2024-05-20,User_E,USA,92,30
+809,Document Control,Quality,Closed,Critical,2023-05-18,2024-01-26,User_E,Germany,91,91
+810,CAPA,Manufacturing,On Hold,High,2023-10-27,2023-11-12,User_A,UK,78,49
+811,Document Control,Operations,On Hold,Medium,2024-01-30,2024-06-06,User_B,UK,92,111
+812,CAPA,Quality,Open,Low,2023-07-26,2023-07-17,User_E,Canada,87,97
+813,Audit,Regulatory,Closed,Medium,2023-12-02,2024-06-09,User_E,India,90,106
+814,Training,Manufacturing,In Progress,Low,2023-03-22,2024-03-12,User_C,Germany,80,101
+815,Training,IT,Closed,Medium,2023-08-06,2024-05-26,User_E,India,93,75
+816,Change Control,IT,On Hold,High,2023-01-02,2023-09-27,User_B,Germany,74,16
+817,Document Control,Operations,On Hold,Low,2023-06-27,2024-06-06,User_D,UK,73,99
+818,CAPA,IT,Open,High,2024-01-31,2023-03-22,User_D,Canada,78,36
+819,CAPA,Manufacturing,Open,High,2024-01-06,2024-05-02,User_D,India,74,24
+820,Deviation,Manufacturing,On Hold,Low,2023-12-12,2023-07-07,User_D,UK,65,55
+821,Change Control,IT,In Progress,Low,2023-10-06,2024-04-11,User_C,Germany,68,85
+822,Deviation,Manufacturing,In Progress,Critical,2023-05-26,2023-07-18,User_E,India,96,40
+823,Deviation,Operations,Closed,Critical,2023-11-14,2023-10-28,User_D,India,79,71
+824,Deviation,Quality,On Hold,Critical,2023-08-12,2024-06-13,User_A,UK,93,5
+825,Document Control,Operations,On Hold,High,2024-01-04,2023-10-29,User_D,India,97,118
+826,Document Control,Operations,In Progress,High,2024-01-19,2023-10-20,User_E,Canada,85,31
+827,Audit,Manufacturing,In Progress,Critical,2023-03-03,2024-07-07,User_D,Canada,77,115
+828,Audit,Quality,On Hold,High,2023-10-21,2024-01-22,User_C,UK,87,44
+829,Deviation,Manufacturing,Open,High,2023-08-27,2023-06-15,User_B,Germany,68,101
+830,Change Control,Regulatory,On Hold,Low,2023-07-14,2024-06-01,User_B,UK,91,88
+831,CAPA,Manufacturing,On Hold,Low,2023-06-15,2024-02-27,User_E,Canada,65,18
+832,Document Control,Manufacturing,In Progress,High,2024-03-26,2024-06-21,User_B,USA,73,104
+833,Change Control,Manufacturing,In Progress,Critical,2023-08-10,2023-12-31,User_B,USA,87,73
+834,Training,Quality,Open,Medium,2023-03-02,2024-07-22,User_A,India,83,91
+835,Document Control,Manufacturing,Open,Critical,2023-05-09,2023-07-16,User_E,India,72,113
+836,Document Control,Quality,Closed,Medium,2024-04-22,2023-02-10,User_E,USA,71,83
+837,Audit,IT,On Hold,Critical,2023-06-22,2023-09-27,User_B,Canada,78,10
+838,CAPA,Regulatory,In Progress,Low,2024-04-24,2024-03-06,User_B,India,80,37
+839,CAPA,Quality,Open,High,2023-06-05,2024-06-22,User_B,UK,86,59
+840,Training,IT,Closed,High,2024-02-09,2024-07-14,User_C,UK,78,23
+841,Training,Quality,Closed,Low,2024-01-13,2023-11-10,User_D,Canada,83,81
+842,Document Control,Quality,In Progress,Medium,2023-04-20,2023-02-18,User_C,India,85,33
+843,Deviation,Regulatory,In Progress,Medium,2023-09-26,2024-05-13,User_E,UK,87,65
+844,Audit,Operations,Closed,Medium,2024-02-15,2024-07-05,User_A,India,77,74
+845,Audit,Operations,Open,Low,2023-12-22,2023-10-15,User_D,India,95,83
+846,Document Control,Quality,Closed,Medium,2024-01-26,2023-08-01,User_A,UK,88,84
+847,Change Control,Manufacturing,On Hold,Low,2023-10-05,2023-03-17,User_E,USA,76,28
+848,Deviation,IT,On Hold,Critical,2023-03-15,2023-04-28,User_E,UK,63,27
+849,Document Control,Manufacturing,In Progress,Critical,2024-05-01,2023-10-05,User_A,Canada,88,116
+850,Deviation,Manufacturing,Open,Low,2024-03-12,2023-08-20,User_A,Germany,63,14
+851,Deviation,Quality,Open,High,2024-04-07,2024-06-23,User_A,UK,69,58
+852,Deviation,Quality,On Hold,Critical,2023-07-26,2023-04-10,User_E,India,84,109
+853,Document Control,Quality,Closed,Medium,2024-01-23,2023-09-22,User_B,India,90,45
+854,Audit,Quality,In Progress,Low,2024-04-24,2024-04-09,User_A,UK,62,53
+855,Audit,Operations,Closed,Medium,2023-10-06,2023-09-20,User_D,Germany,61,21
+856,Deviation,Quality,Closed,Medium,2024-01-10,2023-09-24,User_E,UK,84,117
+857,Change Control,Operations,Closed,High,2023-11-22,2024-01-28,User_C,Germany,65,60
+858,CAPA,Operations,Open,Medium,2024-04-16,2024-03-27,User_C,Germany,85,112
+859,Document Control,Quality,On Hold,High,2023-12-06,2023-04-10,User_D,Canada,67,49
+860,CAPA,Regulatory,Open,Critical,2023-12-23,2024-02-04,User_B,India,94,34
+861,Change Control,IT,On Hold,Low,2023-12-06,2024-08-14,User_A,India,86,48
+862,Document Control,Manufacturing,In Progress,Medium,2023-07-23,2023-02-23,User_E,Germany,84,114
+863,Deviation,Operations,In Progress,Low,2023-06-10,2023-01-29,User_A,India,77,78
+864,Audit,IT,Closed,Medium,2023-01-28,2023-04-21,User_E,USA,60,59
+865,CAPA,Regulatory,On Hold,Low,2024-01-27,2024-01-02,User_C,Germany,98,23
+866,Training,Manufacturing,On Hold,Medium,2023-09-14,2024-07-05,User_A,India,62,33
+867,Training,Manufacturing,On Hold,Medium,2023-06-14,2023-02-12,User_D,USA,63,6
+868,Change Control,Operations,Closed,Medium,2023-03-04,2023-08-27,User_B,Canada,96,40
+869,Deviation,Quality,Closed,Medium,2023-01-22,2024-06-17,User_D,India,74,23
+870,CAPA,Regulatory,In Progress,Medium,2023-03-11,2023-06-14,User_B,USA,67,11
+871,Deviation,Operations,Open,Medium,2024-01-16,2024-03-08,User_A,UK,97,30
+872,CAPA,Regulatory,On Hold,Medium,2024-02-09,2023-09-13,User_A,UK,78,83
+873,Change Control,Quality,On Hold,Medium,2023-04-06,2024-02-19,User_B,USA,85,115
+874,Change Control,Quality,Open,Medium,2023-06-12,2024-07-04,User_C,Germany,98,42
+875,Training,Operations,On Hold,Low,2023-03-20,2023-06-20,User_E,Germany,69,7
+876,Deviation,Quality,Closed,High,2023-01-05,2023-05-07,User_D,India,97,106
+877,Document Control,IT,Closed,Medium,2023-11-12,2023-10-08,User_D,UK,73,84
+878,Training,Manufacturing,On Hold,High,2023-04-30,2024-05-11,User_D,Germany,78,70
+879,Deviation,Operations,Closed,Medium,2023-10-29,2023-07-01,User_A,Germany,89,99
+880,Training,Regulatory,Closed,Medium,2023-06-27,2023-10-11,User_D,UK,64,96
+881,Document Control,IT,On Hold,Low,2023-06-25,2023-09-26,User_E,Canada,90,75
+882,Audit,Operations,In Progress,Critical,2024-01-25,2023-05-25,User_E,Germany,66,98
+883,Audit,Quality,Open,Critical,2023-08-05,2024-03-07,User_B,USA,78,47
+884,Audit,Quality,Closed,Low,2023-02-25,2024-03-06,User_A,India,90,66
+885,Audit,Quality,In Progress,High,2024-01-01,2023-07-15,User_E,Germany,98,75
+886,CAPA,Quality,Closed,Critical,2023-07-06,2024-01-09,User_C,Germany,83,104
+887,Audit,Regulatory,Closed,Low,2023-08-20,2024-01-23,User_A,Canada,93,97
+888,Document Control,IT,Open,Low,2023-09-12,2024-06-16,User_A,USA,82,28
+889,Change Control,Manufacturing,Closed,Critical,2024-02-17,2024-08-12,User_E,India,99,43
+890,Change Control,Regulatory,Open,High,2024-03-30,2023-07-25,User_C,Germany,65,72
+891,CAPA,Regulatory,Open,Low,2023-04-14,2023-04-18,User_B,India,97,97
+892,Audit,Manufacturing,Open,Medium,2023-03-18,2023-02-01,User_E,UK,95,48
+893,Audit,Manufacturing,In Progress,High,2023-08-18,2024-04-04,User_C,Germany,86,9
+894,Audit,Quality,On Hold,High,2024-02-06,2023-07-01,User_A,Germany,70,59
+895,Training,Regulatory,In Progress,Critical,2023-09-15,2024-01-28,User_C,UK,64,97
+896,Deviation,Operations,On Hold,Critical,2023-09-21,2023-05-24,User_A,Canada,76,34
+897,Training,Manufacturing,On Hold,Medium,2023-11-27,2024-03-11,User_E,Germany,66,33
+898,Deviation,Manufacturing,Open,Low,2024-04-25,2023-02-04,User_E,India,86,30
+899,Audit,IT,Closed,Critical,2023-07-01,2024-05-27,User_D,USA,74,87
+900,Audit,Operations,Open,Critical,2024-01-16,2023-07-14,User_D,India,72,30
+901,Training,Operations,Closed,High,2023-09-13,2023-04-05,User_D,Canada,70,41
+902,Training,Manufacturing,On Hold,Critical,2023-02-07,2024-07-30,User_E,USA,85,95
+903,Deviation,Quality,Open,Critical,2023-06-25,2023-06-03,User_B,India,81,98
+904,Change Control,IT,Closed,Critical,2023-01-27,2024-02-26,User_E,India,87,119
+905,Deviation,Operations,In Progress,Critical,2023-10-03,2023-08-22,User_C,UK,83,57
+906,Training,Manufacturing,Closed,High,2023-05-20,2023-08-18,User_E,Canada,88,34
+907,Document Control,Operations,Open,Medium,2023-10-26,2023-07-08,User_E,UK,68,7
+908,Training,IT,In Progress,Medium,2024-03-20,2024-03-18,User_A,USA,63,47
+909,Document Control,IT,Closed,Low,2023-10-14,2023-10-02,User_A,UK,77,11
+910,CAPA,Regulatory,Closed,Critical,2023-04-01,2024-03-14,User_A,Canada,75,53
+911,Training,Manufacturing,Closed,High,2024-04-24,2024-03-01,User_E,Germany,92,77
+912,CAPA,IT,Closed,Low,2023-03-02,2024-04-07,User_B,Germany,88,45
+913,Change Control,Regulatory,Closed,Low,2024-04-02,2023-07-26,User_C,USA,98,110
+914,Deviation,Regulatory,In Progress,Medium,2024-03-26,2024-07-17,User_C,Germany,69,81
+915,Document Control,Operations,On Hold,High,2023-12-31,2023-03-04,User_B,UK,68,83
+916,Deviation,Operations,In Progress,High,2023-12-13,2024-05-04,User_B,USA,90,58
+917,CAPA,Regulatory,In Progress,High,2023-06-12,2024-03-28,User_C,Canada,87,73
+918,Document Control,Operations,In Progress,Medium,2023-12-17,2023-12-06,User_D,USA,62,97
+919,Deviation,IT,On Hold,Medium,2023-05-23,2023-09-18,User_A,USA,73,103
+920,Training,Quality,Open,Medium,2024-02-04,2023-05-13,User_A,India,84,95
+921,Audit,IT,On Hold,Medium,2023-09-10,2024-02-01,User_C,India,74,31
+922,CAPA,Regulatory,In Progress,Medium,2023-09-26,2023-12-15,User_B,USA,61,12
+923,Deviation,Regulatory,Closed,Critical,2024-01-04,2023-12-24,User_D,Germany,83,36
+924,CAPA,IT,Closed,Critical,2023-10-18,2023-02-08,User_C,India,73,88
+925,CAPA,Operations,In Progress,High,2024-05-14,2023-02-14,User_A,Canada,66,68
+926,Document Control,Operations,Closed,Low,2024-04-03,2024-06-11,User_E,UK,95,14
+927,Document Control,Regulatory,In Progress,High,2023-07-06,2024-02-10,User_B,India,83,17
+928,Audit,Manufacturing,Closed,Low,2024-02-09,2023-10-31,User_E,USA,86,67
+929,Training,Operations,On Hold,Medium,2024-05-13,2024-08-21,User_C,Germany,96,97
+930,CAPA,IT,Open,Low,2024-03-13,2023-12-25,User_A,UK,97,39
+931,Deviation,Operations,Open,High,2024-04-03,2023-06-06,User_D,India,89,65
+932,Change Control,IT,On Hold,High,2024-02-18,2023-03-18,User_E,Germany,86,58
+933,CAPA,Regulatory,On Hold,Low,2023-10-31,2024-06-13,User_D,Germany,98,12
+934,CAPA,Operations,In Progress,Critical,2023-10-18,2023-05-12,User_A,Germany,74,33
+935,Audit,IT,In Progress,Medium,2023-03-27,2023-12-16,User_E,USA,85,99
+936,Training,Regulatory,In Progress,Medium,2023-06-15,2023-07-04,User_D,Canada,60,45
+937,Change Control,Manufacturing,Closed,High,2024-02-19,2024-04-05,User_D,Germany,63,34
+938,Document Control,IT,In Progress,Critical,2024-04-06,2024-07-20,User_E,UK,88,90
+939,Document Control,Manufacturing,On Hold,Low,2024-02-12,2023-05-26,User_A,India,60,25
+940,Deviation,Manufacturing,Open,Medium,2023-04-24,2023-01-26,User_D,UK,81,80
+941,Change Control,Quality,Closed,Critical,2024-03-08,2023-12-09,User_C,USA,70,15
+942,Document Control,Operations,In Progress,Medium,2024-04-24,2023-07-24,User_E,USA,69,6
+943,Deviation,IT,Closed,Critical,2023-12-22,2024-05-20,User_B,UK,76,54
+944,Training,Manufacturing,Closed,Critical,2024-02-20,2023-01-19,User_B,Canada,95,45
+945,Deviation,Quality,In Progress,High,2023-07-02,2023-12-10,User_A,USA,85,70
+946,Document Control,Regulatory,Closed,Medium,2023-07-26,2023-12-09,User_C,USA,80,102
+947,Audit,IT,Open,Low,2023-09-13,2023-12-03,User_D,UK,72,7
+948,Audit,Manufacturing,On Hold,High,2023-08-23,2023-01-25,User_B,USA,68,84
+949,Audit,Operations,On Hold,High,2024-03-17,2023-08-24,User_A,Canada,70,55
+950,Document Control,Quality,Open,Low,2023-12-21,2024-03-10,User_C,Canada,70,72
+951,Audit,Manufacturing,Closed,High,2023-01-03,2024-02-22,User_C,Canada,65,91
+952,Change Control,Operations,In Progress,Critical,2023-07-27,2023-05-03,User_A,India,60,118
+953,Training,Manufacturing,Closed,Critical,2023-07-16,2024-03-13,User_A,Canada,65,88
+954,Deviation,IT,Open,Medium,2023-12-07,2023-01-11,User_D,Canada,72,29
+955,Deviation,IT,Closed,Medium,2023-05-05,2023-10-03,User_A,India,81,34
+956,Document Control,IT,On Hold,Low,2023-05-18,2024-05-15,User_D,Germany,90,86
+957,Audit,Quality,Closed,Medium,2023-12-05,2023-08-06,User_D,USA,81,110
+958,Audit,IT,Open,Critical,2023-01-25,2024-01-14,User_E,Canada,96,15
+959,CAPA,Operations,On Hold,Low,2023-03-09,2023-11-12,User_C,USA,86,97
+960,Training,Manufacturing,Closed,Low,2023-03-02,2023-01-22,User_C,UK,73,21
+961,Change Control,Regulatory,Closed,Medium,2023-01-29,2023-12-21,User_C,USA,64,30
+962,Deviation,Operations,On Hold,Critical,2024-01-18,2024-04-19,User_E,India,95,27
+963,CAPA,Operations,In Progress,Low,2023-01-19,2024-05-18,User_D,USA,91,60
+964,CAPA,IT,On Hold,Critical,2023-06-20,2024-01-13,User_D,USA,93,56
+965,Document Control,Quality,In Progress,Critical,2024-03-25,2024-03-05,User_A,USA,66,52
+966,Deviation,Manufacturing,Open,Critical,2023-03-15,2023-06-30,User_E,Germany,69,24
+967,Document Control,Quality,Open,Medium,2023-03-02,2023-05-24,User_A,Germany,76,113
+968,Change Control,Manufacturing,On Hold,High,2024-03-02,2024-03-12,User_E,UK,89,6
+969,CAPA,Manufacturing,On Hold,High,2023-06-02,2023-02-04,User_A,India,80,92
+970,CAPA,Quality,Open,Low,2023-10-03,2024-06-23,User_B,USA,72,35
+971,Training,Operations,In Progress,Critical,2023-02-17,2023-07-19,User_C,USA,60,31
+972,Change Control,Manufacturing,Open,Medium,2023-07-30,2023-05-31,User_C,USA,60,6
+973,CAPA,Quality,On Hold,Critical,2023-12-09,2024-07-18,User_D,USA,92,82
+974,Change Control,Manufacturing,Open,Critical,2024-02-12,2023-11-21,User_B,Germany,97,8
+975,Deviation,Regulatory,On Hold,Medium,2023-05-19,2024-03-29,User_C,UK,84,117
+976,Audit,Operations,On Hold,High,2023-04-20,2023-11-25,User_D,Canada,85,17
+977,CAPA,IT,Open,Critical,2024-04-26,2024-03-26,User_B,India,72,104
+978,Training,Manufacturing,In Progress,Critical,2023-07-02,2023-04-12,User_C,USA,87,39
+979,Deviation,Regulatory,Closed,High,2023-01-28,2023-07-08,User_A,UK,92,112
+980,Change Control,IT,Open,Medium,2023-07-16,2023-03-07,User_E,Canada,96,76
+981,Document Control,IT,Closed,Low,2023-07-10,2023-06-14,User_B,UK,89,70
+982,Deviation,Manufacturing,Open,High,2023-11-11,2023-05-01,User_D,Germany,67,10
+983,CAPA,Quality,Closed,Low,2024-01-24,2023-05-27,User_B,Canada,60,35
+984,Change Control,Manufacturing,In Progress,Low,2023-02-20,2023-08-30,User_D,UK,71,14
+985,Audit,Regulatory,In Progress,High,2023-05-29,2024-04-22,User_B,Germany,64,112
+986,Deviation,IT,Open,Critical,2023-09-25,2024-05-05,User_D,UK,83,25
+987,CAPA,Manufacturing,On Hold,Low,2023-02-19,2023-03-19,User_C,UK,65,110
+988,Training,Quality,Closed,Low,2024-01-23,2023-09-16,User_A,Canada,84,78
+989,Document Control,Manufacturing,On Hold,Medium,2023-09-03,2023-11-29,User_C,Germany,60,27
+990,Change Control,Operations,On Hold,Critical,2023-04-23,2024-06-11,User_A,USA,84,7
+991,Deviation,Quality,On Hold,Low,2023-06-19,2024-03-17,User_C,India,60,36
+992,Deviation,Regulatory,In Progress,Medium,2024-04-12,2024-05-11,User_C,Canada,91,24
+993,Audit,IT,Open,Critical,2023-06-15,2024-03-14,User_B,Germany,62,78
+994,Audit,Manufacturing,Open,High,2024-02-13,2023-10-06,User_E,UK,78,33
+995,Training,Quality,In Progress,High,2023-01-14,2024-06-30,User_D,Germany,88,109
+996,Document Control,Operations,In Progress,Medium,2023-07-22,2023-06-07,User_D,India,61,56
+997,Training,Quality,Open,High,2023-10-15,2023-05-08,User_D,India,68,119
+998,CAPA,Operations,On Hold,Low,2024-01-30,2024-01-12,User_A,USA,76,50
+999,CAPA,Regulatory,Closed,Critical,2023-07-08,2023-03-17,User_D,USA,95,38
+1000,Training,IT,Closed,Low,2024-02-06,2024-01-15,User_D,India,76,105
+1001,Document Control,Regulatory,Closed,Low,2023-06-04,2023-07-04,User_B,Canada,71,88
+1002,Training,Manufacturing,On Hold,High,2023-02-24,2024-08-20,User_C,Canada,79,65
+1003,Document Control,Quality,Open,Low,2023-07-01,2024-05-19,User_D,UK,62,76
+1004,Document Control,Operations,In Progress,High,2023-07-29,2023-05-04,User_E,USA,63,75
+1005,Change Control,Operations,Open,Critical,2024-01-11,2023-05-01,User_D,UK,76,74
+1006,Document Control,Quality,On Hold,Critical,2024-04-15,2024-03-24,User_A,USA,96,15
+1007,Audit,Quality,In Progress,Low,2023-03-16,2023-06-06,User_A,India,74,112
+1008,Document Control,Manufacturing,On Hold,Medium,2023-10-04,2023-02-14,User_A,Canada,92,86
+1009,Document Control,Regulatory,Closed,High,2024-03-03,2023-11-15,User_D,Canada,75,119
+1010,Document Control,Operations,Closed,High,2023-05-13,2024-07-01,User_B,India,70,110
+1011,CAPA,Manufacturing,On Hold,Low,2023-12-09,2023-01-24,User_E,UK,79,97
+1012,Audit,Regulatory,In Progress,High,2024-02-29,2024-01-19,User_D,UK,97,93
+1013,Audit,Manufacturing,In Progress,High,2023-02-28,2024-07-20,User_B,Germany,83,67
+1014,Training,Operations,Open,Medium,2023-12-11,2024-03-13,User_B,USA,75,25
+1015,Change Control,Quality,Closed,Medium,2024-05-03,2023-08-31,User_D,UK,89,114
+1016,Document Control,Quality,Open,Low,2023-07-01,2024-07-26,User_D,India,93,7
+1017,Deviation,Regulatory,Open,Medium,2024-04-02,2024-03-25,User_B,UK,60,86
+1018,Change Control,IT,On Hold,Low,2024-02-10,2024-05-26,User_B,Canada,83,92
+1019,Change Control,Regulatory,On Hold,Critical,2023-12-05,2023-10-12,User_B,USA,83,115
+1020,Audit,IT,Open,Low,2023-11-17,2023-03-27,User_D,Germany,68,106
+1021,Change Control,Manufacturing,Closed,Critical,2023-03-05,2024-03-24,User_B,USA,81,14
+1022,Document Control,Manufacturing,On Hold,Low,2023-11-23,2023-10-26,User_A,Canada,71,31
+1023,Document Control,Operations,Open,High,2023-09-17,2024-07-03,User_D,Canada,76,16
+1024,CAPA,IT,Open,Medium,2023-07-12,2023-09-20,User_A,Canada,84,11
+1025,Document Control,Operations,Open,Critical,2023-05-23,2023-05-16,User_C,Canada,87,21
+1026,Document Control,Quality,Open,Low,2023-04-14,2023-07-06,User_D,India,74,69
+1027,Audit,IT,Open,Medium,2024-04-04,2023-02-16,User_C,Germany,89,68
+1028,Document Control,Regulatory,Open,Low,2024-02-10,2024-02-24,User_B,Canada,86,118
+1029,CAPA,Quality,On Hold,Medium,2023-08-02,2023-05-17,User_B,Canada,81,30
+1030,Deviation,Quality,Closed,Medium,2023-08-30,2024-05-07,User_E,UK,69,19
+1031,Audit,Regulatory,Open,Low,2024-03-06,2023-06-27,User_B,Germany,90,119
+1032,Deviation,Quality,In Progress,Critical,2023-07-28,2023-10-31,User_C,USA,86,37
+1033,Audit,IT,On Hold,Critical,2023-04-03,2023-12-19,User_B,Germany,71,66
+1034,Training,Operations,On Hold,High,2024-03-05,2023-11-16,User_D,Germany,90,105
+1035,Change Control,Quality,Open,Medium,2023-05-22,2024-06-21,User_B,Germany,91,51
+1036,Training,IT,On Hold,High,2024-03-09,2024-07-03,User_E,Canada,91,99
+1037,Document Control,Manufacturing,Open,High,2024-02-08,2024-03-04,User_B,Canada,94,39
+1038,Deviation,IT,Closed,Low,2024-03-09,2024-03-29,User_C,India,80,69
+1039,Document Control,Operations,Closed,Low,2023-04-22,2024-07-21,User_C,USA,69,76
+1040,Change Control,IT,On Hold,Low,2024-02-21,2023-09-03,User_B,UK,75,80
+1041,Audit,Regulatory,On Hold,Medium,2024-01-10,2024-03-24,User_C,Germany,66,87
+1042,Change Control,Operations,In Progress,Low,2023-02-28,2023-08-12,User_C,USA,63,29
+1043,CAPA,Manufacturing,On Hold,Low,2023-02-12,2023-04-05,User_E,USA,86,61
+1044,Change Control,Regulatory,In Progress,Medium,2023-07-26,2023-04-05,User_D,India,84,36
+1045,CAPA,IT,Closed,Medium,2023-09-25,2024-05-13,User_E,UK,90,67
+1046,Change Control,Operations,Closed,Critical,2023-10-23,2023-03-16,User_A,Germany,70,16
+1047,CAPA,Manufacturing,Open,Low,2023-04-28,2023-03-15,User_E,UK,79,67
+1048,Deviation,Regulatory,Closed,Low,2023-01-20,2023-12-19,User_B,India,95,81
+1049,Document Control,Manufacturing,In Progress,Low,2023-08-10,2023-12-28,User_D,Canada,76,96
+1050,Document Control,IT,On Hold,Critical,2023-06-15,2023-06-17,User_B,USA,70,5
+1051,Training,Manufacturing,Open,Low,2023-05-11,2024-08-21,User_A,Germany,89,55
+1052,Document Control,Quality,In Progress,Critical,2023-06-05,2024-05-15,User_D,Canada,94,74
+1053,Audit,Regulatory,On Hold,High,2023-07-03,2024-04-17,User_C,India,97,12
+1054,Change Control,Manufacturing,Open,Critical,2023-03-31,2023-08-23,User_E,UK,81,72
+1055,Training,IT,Closed,High,2023-04-04,2023-11-19,User_B,USA,86,9
+1056,Audit,IT,In Progress,Low,2023-01-13,2024-04-20,User_A,Germany,96,93
+1057,Audit,Manufacturing,On Hold,High,2024-04-05,2023-04-08,User_C,Canada,94,90
+1058,CAPA,IT,Open,Critical,2023-11-18,2023-11-09,User_E,Canada,63,96
+1059,Document Control,Operations,Open,Medium,2023-10-20,2024-03-20,User_C,USA,75,43
+1060,Deviation,Operations,Closed,High,2024-03-08,2023-05-25,User_E,UK,75,27
+1061,Deviation,Operations,On Hold,High,2023-08-18,2023-03-01,User_D,India,80,72
+1062,Training,Quality,Closed,Low,2023-11-18,2024-03-17,User_C,UK,85,56
+1063,Deviation,Manufacturing,Closed,Critical,2023-10-19,2023-12-16,User_C,UK,95,8
+1064,Change Control,Quality,On Hold,High,2024-03-13,2023-12-23,User_C,UK,78,51
+1065,Deviation,IT,On Hold,High,2023-01-26,2023-12-23,User_D,USA,76,25
+1066,Training,Quality,On Hold,High,2023-03-16,2023-09-12,User_A,USA,85,105
+1067,Deviation,IT,In Progress,High,2024-03-31,2023-04-29,User_E,India,81,60
+1068,Change Control,IT,On Hold,Medium,2023-12-30,2024-06-26,User_C,UK,87,109
+1069,CAPA,Regulatory,Open,Critical,2024-02-28,2023-04-10,User_D,USA,60,70
+1070,Training,Operations,Closed,Low,2023-10-26,2023-11-02,User_A,India,95,63
+1071,CAPA,IT,In Progress,Low,2023-05-30,2023-05-02,User_E,India,96,11
+1072,CAPA,Regulatory,On Hold,Medium,2023-05-28,2024-08-21,User_D,UK,61,53
+1073,CAPA,Operations,In Progress,Critical,2023-01-08,2023-07-06,User_E,Germany,76,20
+1074,Audit,IT,On Hold,High,2023-01-29,2023-12-19,User_C,UK,99,21
+1075,Document Control,IT,In Progress,Medium,2023-10-23,2023-04-21,User_A,Germany,97,88
+1076,Audit,Quality,Closed,Critical,2024-04-18,2024-02-15,User_D,India,80,91
+1077,Document Control,Quality,Closed,High,2024-02-18,2023-02-07,User_A,USA,68,102
+1078,CAPA,Operations,Open,Medium,2023-07-28,2024-06-30,User_C,Canada,72,79
+1079,Training,IT,Open,Critical,2023-05-08,2023-03-09,User_A,India,70,38
+1080,Document Control,Manufacturing,On Hold,Low,2023-12-06,2024-05-22,User_A,USA,75,37
+1081,Change Control,Quality,Closed,Low,2023-04-26,2023-11-03,User_B,India,75,30
+1082,Change Control,Operations,In Progress,Critical,2024-03-14,2023-05-24,User_A,UK,61,70
+1083,Deviation,IT,In Progress,Low,2023-05-24,2023-12-07,User_E,Germany,67,67
+1084,Document Control,IT,In Progress,Critical,2024-03-05,2023-09-16,User_D,India,72,91
+1085,Training,Manufacturing,Open,High,2023-11-14,2024-07-13,User_B,USA,76,45
+1086,Audit,Operations,In Progress,Critical,2023-08-23,2023-03-26,User_D,UK,98,90
+1087,CAPA,IT,Open,High,2023-01-07,2023-06-27,User_D,Canada,83,62
+1088,Deviation,Quality,Open,Medium,2024-04-08,2024-05-27,User_C,UK,62,102
+1089,Change Control,Manufacturing,On Hold,Critical,2023-02-14,2023-12-31,User_C,Germany,89,83
+1090,Audit,Operations,In Progress,Medium,2024-03-18,2023-08-23,User_B,UK,72,14
+1091,Audit,Manufacturing,In Progress,Low,2023-08-27,2024-06-24,User_C,Canada,78,19
+1092,CAPA,Quality,Closed,High,2024-03-15,2023-06-05,User_C,USA,66,46
+1093,Document Control,Operations,On Hold,Critical,2024-03-07,2023-09-08,User_C,India,68,97
+1094,Change Control,Manufacturing,Closed,Medium,2023-06-04,2023-12-20,User_D,Germany,78,61
+1095,Training,Regulatory,On Hold,High,2023-06-30,2023-02-14,User_B,Canada,99,91
+1096,Audit,Quality,In Progress,High,2023-08-03,2023-01-11,User_D,Germany,81,21
+1097,CAPA,Quality,Open,Low,2023-03-29,2023-06-12,User_E,UK,77,64
+1098,Training,Quality,Open,Low,2023-09-13,2024-03-14,User_D,Germany,82,13
+1099,Document Control,Regulatory,Open,High,2023-03-14,2024-06-01,User_E,Canada,61,118
+1100,Change Control,Regulatory,Open,High,2024-02-23,2023-05-16,User_A,India,70,40
+1101,Document Control,IT,Open,Critical,2023-06-28,2024-05-15,User_A,India,90,77
+1102,Audit,Manufacturing,Closed,High,2023-07-31,2024-05-06,User_E,Germany,92,84
+1103,Training,IT,On Hold,Critical,2023-10-20,2023-12-21,User_E,USA,73,40
+1104,Training,Manufacturing,In Progress,High,2023-08-22,2023-08-19,User_D,Germany,75,52
+1105,Training,Regulatory,Closed,Low,2024-04-09,2023-02-04,User_E,UK,70,55
+1106,Audit,Regulatory,On Hold,Critical,2023-08-27,2024-06-21,User_B,India,92,101
+1107,Audit,IT,Open,Medium,2023-08-11,2023-07-11,User_A,India,66,99
+1108,Document Control,Operations,On Hold,Low,2023-04-29,2024-05-23,User_A,India,90,74
+1109,Deviation,IT,On Hold,Critical,2023-11-09,2023-02-21,User_E,USA,73,78
+1110,Document Control,Manufacturing,Open,Critical,2023-09-21,2024-05-05,User_C,USA,87,84
+1111,Change Control,IT,Open,Medium,2023-07-26,2024-03-24,User_C,Canada,75,72
+1112,CAPA,Quality,Open,Critical,2023-04-05,2024-02-16,User_E,Germany,78,26
+1113,Training,Manufacturing,In Progress,High,2024-01-08,2024-07-09,User_B,Germany,76,81
+1114,Deviation,Manufacturing,Open,Medium,2023-08-10,2023-12-21,User_C,UK,85,84
+1115,CAPA,Operations,In Progress,Low,2024-01-01,2023-02-24,User_E,India,65,97
+1116,Deviation,Regulatory,Open,Low,2023-10-03,2023-01-31,User_B,USA,68,10
+1117,Document Control,Manufacturing,In Progress,High,2024-01-15,2023-03-21,User_B,UK,76,30
+1118,Audit,Regulatory,On Hold,Low,2023-08-19,2023-02-27,User_D,UK,90,79
+1119,Training,IT,Closed,Critical,2023-11-05,2024-05-15,User_B,USA,71,92
+1120,Document Control,Quality,On Hold,Critical,2023-04-29,2024-07-14,User_C,Germany,82,97
+1121,CAPA,Operations,On Hold,High,2023-09-25,2023-10-24,User_C,India,64,7
+1122,CAPA,Regulatory,Open,Low,2024-03-08,2023-01-20,User_E,Germany,95,56
+1123,CAPA,Manufacturing,In Progress,Low,2023-09-30,2024-07-05,User_E,UK,95,78
+1124,CAPA,Regulatory,Closed,High,2023-03-05,2023-10-11,User_B,India,62,64
+1125,CAPA,Manufacturing,Open,Medium,2023-10-25,2024-01-26,User_A,Canada,83,67
+1126,Deviation,Regulatory,Open,Low,2023-12-16,2023-12-05,User_D,UK,76,69
+1127,Document Control,Manufacturing,Open,Medium,2024-02-17,2024-05-03,User_A,Germany,98,56
+1128,Training,IT,On Hold,Low,2024-02-07,2023-01-25,User_B,Germany,85,111
+1129,Audit,Manufacturing,In Progress,Low,2024-05-08,2024-06-09,User_B,Germany,63,94
+1130,Audit,Manufacturing,In Progress,Low,2023-01-11,2023-07-20,User_A,USA,71,80
+1131,Document Control,Quality,Closed,Low,2023-04-08,2023-06-27,User_D,UK,60,18
+1132,Document Control,Manufacturing,In Progress,Critical,2024-03-09,2024-06-14,User_A,India,80,93
+1133,Audit,Quality,In Progress,Medium,2023-03-12,2023-05-27,User_E,Germany,78,76
+1134,Audit,Operations,Open,Medium,2023-12-30,2023-06-13,User_C,Germany,80,111
+1135,Deviation,Quality,Open,Low,2023-02-27,2024-02-02,User_E,USA,77,72
+1136,Change Control,IT,On Hold,Low,2023-10-17,2023-08-07,User_C,India,62,32
+1137,Training,Quality,Open,Medium,2023-09-08,2023-10-09,User_B,UK,91,75
+1138,CAPA,Operations,Open,Critical,2023-10-03,2023-06-02,User_D,Canada,69,14
+1139,Change Control,IT,Open,High,2023-02-19,2023-03-20,User_A,USA,99,119
+1140,Document Control,Regulatory,Open,High,2023-12-24,2023-09-14,User_D,UK,74,61
+1141,Audit,Regulatory,On Hold,Medium,2023-08-04,2023-09-28,User_A,Canada,64,104
+1142,Change Control,Quality,Open,Low,2024-01-29,2023-03-30,User_E,Germany,63,70
+1143,Training,Quality,Closed,Low,2024-02-20,2024-06-18,User_E,Germany,87,94
+1144,Document Control,Operations,Closed,Critical,2023-02-21,2023-12-06,User_A,India,63,54
+1145,CAPA,Operations,Closed,High,2023-09-28,2023-07-18,User_D,Canada,74,18
+1146,CAPA,Manufacturing,Closed,Critical,2024-04-29,2023-04-15,User_A,Germany,76,20
+1147,Training,Operations,Open,High,2023-03-25,2023-01-18,User_B,Germany,62,58
+1148,Training,Manufacturing,Closed,Medium,2024-01-22,2023-03-18,User_E,India,69,47
+1149,Audit,IT,Open,High,2023-10-20,2024-05-20,User_B,UK,82,46
+1150,CAPA,Quality,On Hold,Critical,2023-05-06,2023-07-20,User_E,Germany,77,85
+1151,Document Control,IT,Closed,Critical,2023-10-23,2024-01-11,User_E,USA,60,114
+1152,Change Control,Operations,In Progress,Critical,2023-03-13,2024-06-14,User_C,USA,94,26
+1153,Document Control,IT,Closed,Medium,2023-10-23,2023-05-07,User_B,UK,90,72
+1154,Deviation,IT,Closed,High,2023-08-24,2023-10-04,User_B,Canada,60,23
+1155,Deviation,IT,Open,High,2023-02-25,2024-05-09,User_C,India,62,70
+1156,Training,Operations,Closed,Critical,2024-02-11,2024-06-02,User_D,USA,62,43
+1157,Audit,IT,In Progress,High,2023-12-26,2023-11-04,User_B,USA,96,77
+1158,Deviation,Manufacturing,Open,Low,2024-01-30,2023-06-23,User_A,UK,78,23
+1159,CAPA,Operations,Open,Low,2023-04-20,2024-01-21,User_C,Canada,88,20
+1160,Document Control,IT,On Hold,Low,2023-07-11,2023-10-05,User_B,Canada,84,58
+1161,Document Control,Operations,On Hold,High,2024-01-27,2024-07-12,User_D,UK,92,29
+1162,Training,Regulatory,Closed,Medium,2023-04-03,2023-03-25,User_B,USA,95,116
+1163,Change Control,Manufacturing,On Hold,Medium,2023-12-16,2024-06-01,User_E,India,88,22
+1164,Training,IT,On Hold,Medium,2023-02-25,2023-03-24,User_A,USA,85,27
+1165,Change Control,Regulatory,On Hold,Medium,2023-03-01,2023-11-14,User_C,Canada,63,89
+1166,Training,Regulatory,Open,Low,2023-05-18,2023-07-28,User_E,USA,73,15
+1167,Training,Operations,Open,Low,2023-02-08,2023-05-20,User_D,India,86,43
+1168,Training,Regulatory,Open,Critical,2023-01-28,2024-08-04,User_E,Germany,92,109
+1169,Change Control,Manufacturing,On Hold,High,2023-02-18,2024-05-11,User_E,USA,81,72
+1170,Change Control,Manufacturing,Open,High,2024-02-24,2023-06-10,User_D,UK,62,29
+1171,Training,Quality,On Hold,Medium,2023-05-05,2023-08-04,User_E,Germany,82,67
+1172,Deviation,Manufacturing,Open,Low,2023-01-13,2023-07-08,User_C,UK,80,100
+1173,Audit,Regulatory,Open,Medium,2024-04-24,2023-07-26,User_B,UK,82,34
+1174,Audit,Manufacturing,In Progress,Critical,2023-02-05,2023-04-09,User_E,UK,63,49
+1175,Audit,Operations,Closed,High,2023-04-11,2024-03-19,User_C,USA,80,94
+1176,Change Control,Quality,On Hold,High,2023-10-09,2023-07-12,User_B,Canada,96,65
+1177,Change Control,Regulatory,In Progress,Medium,2023-03-27,2023-08-07,User_B,Germany,90,104
+1178,Deviation,Quality,Open,Critical,2023-01-04,2024-05-17,User_E,India,80,55
+1179,Audit,Regulatory,On Hold,High,2023-08-11,2023-05-20,User_C,Canada,85,102
+1180,Audit,Operations,Open,Critical,2023-12-04,2023-01-23,User_E,USA,94,13
+1181,Training,Quality,Closed,Critical,2024-03-23,2023-04-26,User_D,UK,97,80
+1182,Change Control,IT,In Progress,Medium,2023-06-15,2024-01-20,User_B,India,83,6
+1183,Audit,Regulatory,Closed,Low,2024-01-18,2024-08-14,User_E,Germany,70,106
+1184,Document Control,IT,In Progress,Medium,2023-12-10,2023-04-19,User_B,Canada,88,9
+1185,Deviation,Quality,Open,Low,2024-01-18,2024-08-19,User_C,Canada,62,66
+1186,Document Control,IT,Closed,Critical,2024-01-11,2023-07-21,User_A,India,60,73
+1187,Document Control,IT,Closed,Low,2024-04-15,2023-12-01,User_E,USA,78,56
+1188,Deviation,Quality,Open,Critical,2023-10-05,2024-04-21,User_E,Germany,81,90
+1189,Document Control,Operations,Closed,High,2023-05-10,2024-01-12,User_B,India,73,9
+1190,Audit,IT,On Hold,High,2023-01-31,2023-11-24,User_C,UK,73,63
+1191,Change Control,IT,In Progress,High,2024-01-10,2023-06-03,User_D,Germany,75,72
+1192,Deviation,Operations,In Progress,Medium,2023-01-11,2024-01-29,User_C,Canada,92,13
+1193,Training,IT,In Progress,Medium,2024-04-20,2023-08-14,User_E,India,72,97
+1194,Document Control,IT,On Hold,Critical,2023-10-29,2024-01-06,User_D,Canada,97,26
+1195,Deviation,IT,In Progress,High,2023-04-06,2023-11-30,User_C,Canada,71,31
+1196,CAPA,Manufacturing,Open,Medium,2023-07-09,2023-01-25,User_A,Canada,97,14
+1197,CAPA,Operations,Closed,High,2024-03-28,2023-08-15,User_B,USA,98,84
+1198,Change Control,IT,On Hold,Medium,2023-07-11,2024-05-16,User_C,Canada,92,110
+1199,Audit,Operations,In Progress,Low,2024-04-30,2024-07-10,User_C,UK,92,110
+1200,Change Control,Regulatory,Open,Low,2023-09-23,2023-07-12,User_A,UK,88,65
